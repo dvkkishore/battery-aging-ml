@@ -1,0 +1,10 @@
+{
+  "Branch 1 PoC/prepared/eligibility.csv": "a2c5bffd400a4f1a488dfbc3bfe185aecb8ae775be3a5014216f58ae3da312e0",
+  "Branch 1 PoC/prepared/preparation.json": "6cc3889319f116bfbaa39f8c7e76591ce4842be8e1bf9742b1003fe4e85a1346",
+  "Dataset Audit/klick-reference.csv": "5ee56fd6756fc8811fcfc9e4822f6d626e275fd4a491346ad5bdde49bb030554",
+  "Dataset Audit/load_datasets.py": "962ee4e4c5eb1f9772cbde5d5efc4f2fa0aa1b231c6ab5ffa9d6cc619ed13893",
+  "C05 Validation/results/a_manifest.csv": "d488121c63c2b70a0bf7d6f16b75a01ad2490915677cca561a07fc0217daee54",
+  "C05 Validation/results/a_learning_curves.csv": "302075e9c6d30953620b78e09dfc8570e5685650ce9a60ed13ee9ff70d03a14d",
+  "C05 Validation/results/b_klick_eligibility.csv": "6dd16950e273d6576923f84dc71b32ab8ebe4c8d88b0f7880eb09b69745822c6",
+  "KIT_processed/cell_eocv2.zip": "95de03af7d73efdeed97fcd13fbdca2eeabe85b2971b08394b665c8639b3e140"
+}

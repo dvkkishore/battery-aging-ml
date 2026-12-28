@@ -1,0 +1,56 @@
+{
+  "archive_sha256": "5bb11e1a1d3eb5d8a13585bf32a9cfefcf34b94a488b5e0727994861f98d272e",
+  "primary_specimens": 228,
+  "auxiliary_cfg_members": [
+    "cell_cfg_P000_0_S20_C00.csv",
+    "cell_cfg_P000_0_S20_C01.csv",
+    "cell_cfg_P000_0_S20_C02.csv",
+    "cell_cfg_P000_0_S20_C03.csv",
+    "cell_cfg_P000_0_S20_C04.csv",
+    "cell_cfg_P000_0_S20_C05.csv",
+    "cell_cfg_P000_0_S20_C06.csv",
+    "cell_cfg_P000_0_S20_C07.csv",
+    "cell_cfg_P000_0_S20_C08.csv",
+    "cell_cfg_P000_0_S20_C09.csv",
+    "cell_cfg_P000_0_S20_C10.csv",
+    "cell_cfg_P000_0_S20_C11.csv"
+  ],
+  "status_counts": {
+    "scored": 225,
+    "no_comparable_followup_in_window": 3
+  },
+  "origin_nominal_days": 7,
+  "origin_tolerance_days": 2,
+  "horizon_days": 21,
+  "followup_tolerance_days": 3,
+  "first_excluded_manual_index": 28,
+  "model_feature_columns": {
+    "reference": [
+      [
+        "baseline_ah",
+        "origin_age_days",
+        "origin_retention_pp"
+      ],
+      []
+    ],
+    "conditions_exposure": [
+      [
+        "baseline_ah",
+        "origin_age_days",
+        "origin_retention_pp",
+        "nominal_temp_c",
+        "storage_soc_pct",
+        "charge_rate_c",
+        "discharge_rate_c",
+        "aging_v_min",
+        "aging_v_max",
+        "log1p_operating_discharge_ah",
+        "operating_temp_offset_c"
+      ],
+      [
+        "age_mode",
+        "profile_code"
+      ]
+    ]
+  }
+}

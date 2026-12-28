@@ -1,0 +1,42 @@
+C05F end-to-end Linux verification
+Offline Debian 12 x86-64 QEMU guest with pinned Linux wheels and approved project receipts.
+All result tables and figures in this folder are from the Linux execution.
+
+Linux 6.1.0-59-cloud-amd64 x86_64 GNU/Linux
+12.15
+Python 3.11.2
+Command: sh 'C05F Joint Validation/run.sh'
+C05F completed original development draw 1/8
+C05F completed original development draw 2/8
+C05F completed original development draw 3/8
+C05F completed original development draw 4/8
+C05F completed original development draw 5/8
+C05F completed original development draw 6/8
+C05F completed original development draw 7/8
+C05F completed original development draw 8/8
+test_action_and_risk_equivalent_to_all_original_c05d_rules (test_joint.JointTest.test_action_and_risk_equivalent_to_all_original_c05d_rules) ... ok
+test_all_original_stress_levels_and_feature_arms (test_joint.JointTest.test_all_original_stress_levels_and_feature_arms) ... ok
+test_exact_c05a_forecasts_roles_and_source_hashes (test_joint.JointTest.test_exact_c05a_forecasts_roles_and_source_hashes) ... ok
+test_finite_rank_and_unbounded_bands_continue (test_joint.JointTest.test_finite_rank_and_unbounded_bands_continue) ... ok
+test_outage_same_forecast_and_required_input_abstention (test_joint.JointTest.test_outage_same_forecast_and_required_input_abstention) ... ok
+test_plot_output (test_joint.JointTest.test_plot_output) ... ok
+test_policy_conservation_and_guards (test_joint.JointTest.test_policy_conservation_and_guards) ... ok
+test_reference_errors_preserve_actions (test_joint.JointTest.test_reference_errors_preserve_actions) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 13.034s
+
+OK
+workflow_exit=0
+
+The staged Python, shell and test files match the published sources byte for byte.
+The Windows preflight and Linux run agreed on input SHA-256 values, JSON manifests, actions and counts.
+CSV numeric values matched to 1e-8 absolute and relative tolerance.
+The table gives maximum absolute differences over finite numeric values.
+clean_forecasts.csv.gz   27360 rows  max delta 1.13686837722e-13
+example_actions.csv    5472 rows  max delta 4.26325641456e-14
+fold_calibration.csv    4400 rows  max delta 7.28306304154e-14
+forecast_metrics.csv    9160 rows  max delta 1.13686837722e-13
+measurement_tolerance_screen.csv     510 rows  max delta 0
+reference_labels.csv   13440 rows  max delta 7.1054273576e-14
+risk_savings.csv.gz   93280 rows  max delta 1.81898940355e-12

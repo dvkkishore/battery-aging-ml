@@ -1,0 +1,48 @@
+Linux 6.1.0-59-cloud-amd64 x86_64
+12.15
+Python 3.11.2
+Command: sh 'C07 Campaign Feasibility/run.sh'
+Approved dataset files, receipts, and pinned dependencies staged
+Forecasting campaigns complete: kit
+Forecasting campaigns complete: isu_short
+Condition-selection campaigns complete
+Specimen-allocation campaigns complete
+C07 numerical replay completed in 73.2 s
+test_allocation_prior_matures_and_falls_back (test_campaigns.C07.test_allocation_prior_matures_and_falls_back) ... ok
+test_condition_selection_keeps_reserve_and_warmup_fixed (test_campaigns.C07.test_condition_selection_keeps_reserve_and_warmup_fixed) ... ok
+test_exact_costs_and_specimen_roles (test_campaigns.C07.test_exact_costs_and_specimen_roles) ... ok
+test_forecast_decisions_use_mature_disjoint_labels (test_campaigns.C07.test_forecast_decisions_use_mature_disjoint_labels) ... ok
+test_no_clearance_on_unbounded_intervals (test_campaigns.C07.test_no_clearance_on_unbounded_intervals) ... ok
+test_selection_reuses_inner_proper_fit_cost_only (test_campaigns.C07.test_selection_reuses_inner_proper_fit_cost_only) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.420s
+
+OK
+Exit status: 0
+
+Numerical outputs reconcile with the host run. Figures are the three Linux-generated exports.
+f3_budget_results.csv (648 rows)
+f3_campaign_scores.csv (4104 rows)
+f3_slots.csv (25920 rows)
+f4_budget_results.csv (468 rows)
+f4_campaign_scores.csv (1872 rows)
+f4_contrast_panel.csv (4 rows)
+f4_slots.csv (7560 rows)
+forecast_common_panel.csv (360 rows)
+forecast_decisions.csv (360 rows)
+forecast_maturity_gate.csv (540 rows; independent clean ledger reconciliation)
+forecast_metrics.csv (5400 rows)
+forecast_paired.csv (1080 rows)
+forecast_predictions.csv.gz (27000 rows)
+forecast_selection.csv (2150 rows)
+forecast_shadow.csv.gz (36720 rows)
+forecast_slots.csv (7200 rows)
+forecast_summary.csv (450 rows)
+planning_floors.csv (6 rows)
+portfolio_options.csv (5 rows)
+prior_method_evidence.csv (37 rows)
+recorded_chronology.csv (281 rows)
+risk_floors.csv (8 rows)
+source_hashes.json
+total_allocations.csv (9 rows)

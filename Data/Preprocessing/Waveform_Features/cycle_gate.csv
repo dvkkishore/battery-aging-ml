@@ -1,0 +1,4 @@
+archive,specimen,first_member,cycling_files,reference_files,first_file_complete_pairs,candidate_early_pairs,max_boundary_gap_s,median_apparent_ce,median_nominal_discharge_fraction,logged_rest_blocks,comparable_reference_count,minimum_reference_retention_pp,last_reference_retention_pp,reference_80pct_crossings,surface_available,first_cycle_voltage_samples
+47632234_TP_z25_03.zip,TP_z25_03,TP_z25_03/TP_z25_03_02_ZYK.csv,15,14,684,100,0.11299999999755528,0.9998510392273267,0.1500047088864117,0,14,86.58197957668351,86.58197957668351,0,1.0,101
+47632285_TP_z25_02.zip,TP_z25_02,TP_z25_02/TP_z25_02_02_ZYK.csv,15,14,685,100,0.11499999999068677,0.999905225015912,0.14971548772723106,0,14,86.86236299602602,86.86236299602602,0,1.0,100
+47632393_TP_z25_01.zip,TP_z25_01,TP_z25_01/TP_z25_01_02_ZYK.csv,15,14,528,100,0.11500000000523869,0.9998597959122117,0.14970891264240108,0,14,77.20814231779191,77.20814231779191,1,1.0,100

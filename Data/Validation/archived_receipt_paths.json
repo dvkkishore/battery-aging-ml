@@ -1,0 +1,79 @@
+{
+  "Branch 1 PoC/prepared/eligibility.csv": {
+    "path": "Data/Preprocessing/Early_Aging_Forecasting/eligibility.csv"
+  },
+  "Branch 1 PoC/prepared/preparation.json": {
+    "path": "Data/Preprocessing/Early_Aging_Forecasting/preparation.json"
+  },
+  "Branch 1 PoC/results/predictions.csv": {
+    "path": "Results/Tables/Early_Aging_Forecasting/predictions.csv"
+  },
+  "Branch 1 PoC/results/split_manifest.csv": {
+    "path": "Results/Tables/Early_Aging_Forecasting/split_manifest.csv"
+  },
+  "Branch 1 PoC/results/tuning.csv": {
+    "path": "Results/Tables/Early_Aging_Forecasting/tuning.csv"
+  },
+  "Branch 2 PoC/results/f4_klick_feasibility.csv": {
+    "path": "Results/Tables/Specimen_Allocation/f4_klick_feasibility.csv"
+  },
+  "C05 Validation/common.py": {
+    "path": "Implementation/Limited_Data_Evaluation/common.py",
+    "original_sha256": "f740b6fd94b34575f6e32dbfd1db7479730b9b91a9837e0c1280ab28b6f5000b"
+  },
+  "C05 Validation/decisions.py": {
+    "path": "Implementation/Test_Shortening/shadow_decisions.py",
+    "original_sha256": "75121ca9d3530a08510830491f71e0325c6a8283453c64bb2da62541559c66c3"
+  },
+  "C05 Validation/learning.py": {
+    "path": "Implementation/Limited_Data_Evaluation/learning.py",
+    "original_sha256": "ae4f16920578ca20fef9a2167cc2bb3cbdc47e2f8e70d3c67a6755fc5797e95e"
+  },
+  "C05 Validation/measurements.py": {
+    "path": "Implementation/Measurement_Robustness/measurement_errors.py",
+    "original_sha256": "c9266316ffbc9616129f61c56bd0b328b6ea640d02162aff178f2ca7bd9e15d5"
+  },
+  "C05 Validation/results/a_learning_curves.csv": {
+    "path": "Results/Tables/Limited_Data_Evaluation/learning_curves.csv"
+  },
+  "C05 Validation/results/a_manifest.csv": {
+    "path": "Results/Tables/Limited_Data_Evaluation/learning_split_manifest.csv"
+  },
+  "C05 Validation/results/a_predictions.csv": {
+    "path": "Results/Tables/Limited_Data_Evaluation/learning_predictions.csv"
+  },
+  "C05 Validation/results/b_klick_eligibility.csv": {
+    "path": "Results/Tables/External_Validation/Sodium_Ion_Forecasting/sodium_ion_eligibility.csv"
+  },
+  "C05 Validation/results/c_feature_ablations.csv": {
+    "path": "Results/Tables/Measurement_Robustness/feature_ablations.csv"
+  },
+  "C05 Validation/results/c_inputs_sensitivity.csv": {
+    "path": "Results/Tables/Measurement_Robustness/inputs_sensitivity.csv"
+  },
+  "C05 Validation/results/c_labels_sensitivity.csv": {
+    "path": "Results/Tables/Measurement_Robustness/labels_sensitivity.csv"
+  },
+  "C05 Validation/results/d_heldout_forecasts.csv": {
+    "path": "Results/Tables/Test_Shortening/heldout_forecasts.csv"
+  },
+  "C05 Validation/results/d_risk_savings.csv": {
+    "path": "Results/Tables/Test_Shortening/risk_savings.csv"
+  },
+  "C05E Knowledge Reuse/results/cross_chemistry_gates.csv": {
+    "path": "Results/Tables/Knowledge_Reuse/cross_chemistry_gates.csv"
+  },
+  "C05E Knowledge Reuse/results/nonlinear_learning.csv": {
+    "path": "Results/Tables/Knowledge_Reuse/nonlinear_learning.csv"
+  },
+  "Dataset Audit/klick-reference.csv": {
+    "path": "Data/Validation/klick_reference.csv"
+  },
+  "Dataset Audit/klick-rt-reference.csv": {
+    "path": "Data/Validation/klick_rt_reference.csv"
+  },
+  "Dataset Audit/load_datasets.py": {
+    "path": "Data/Validation/load_datasets.py",
+    "original_sha256": "962ee4e4c5eb1f9772cbde5d5efc4f2fa0aa1b231c6ab5ffa9d6cc619ed13893"
+  }
+}

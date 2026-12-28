@@ -1,0 +1,38 @@
+# Early aging forecasting — experimental protocol
+
+## Outcome and clocks
+
+| Item | Definition |
+|---|---|
+| Unit | One primary KIT physical cell and one forecast. P000/S20 is auxiliary routing for existing cells. Condition P001–P076 groups the nominal triplicates. |
+| Eligible reference | Same processed EOC reference screen as dataset audit. `cyc_condition=2`, discharge, 4.2 to 2.5 V targets, −1 A commanded discharge and −0.15 A cutoff. Timestamp and integrated discharge Ah must be finite, and integrated discharge Ah must be negative. Use its magnitude. |
+| Baseline and origin | Exactly one usable baseline at zero-based checkup 0. Exactly one usable checkup 1 within 7 ±2 elapsed days of baseline. Issue the forecast at the actual end timestamp of checkup 1. Treat a completed EOC record as available at its end timestamp. File or ingestion latency is unknown. |
+| Horizon and alignment | Forecast 21 additional wall-clock days from the actual origin. Use the nearest later eligible reference within ±3 days, preferring the earlier measurement for ties. Forecasts use 21 days even when the matched outcome is slightly earlier or later. A day is 86,400 seconds. |
+| Manual check | Reject index 28 and later before selecting the baseline, origin or outcome. The publisher marks the final manual check as CU29 in its one-based convention. |
+| Target and units | `100 × followup_ah / baseline_ah`. Report target levels as percentage of each cell's measured baseline. Differences, residuals and interval widths are in retention percentage points (pp). Positive prediction error denotes overprediction. Preserve measured retention above 100% and leave predictions unclipped. |
+| Unobserved follow-up | Keep the cell eligible at issue time if the two early references exist. Leave the outcome blank when no usable later result matches. The missing cell gets a manifest role and contributes to outcome coverage, with no numerical loss or calibration residual. The publisher's stop reason is retrospective diagnosis only. |
+
+Expected and observed cohorts are recorded in [preparation.json](<../../../Data/Preprocessing/Early_Aging_Forecasting/preparation.json>). `eligibility.csv` records every primary cell and the checkup choices, including exclusions. `examples.csv` contains the scored subset. Source choices are joined by EOC member and zero-based data-row index. `cutoff_s`, `followup_s`, `followup_days`, and `prefix_source_max_s` make timing auditable. [dataset audit data audit](<../../../Data/README.md>)
+
+## Inputs at issue time
+
+| Model input | Arm | Source and calculation |
+|---|---|---|
+| `baseline_ah` | Both | Positive integrated reference Ah at checkup 0. |
+| `origin_age_days` | Both | Baseline-to-origin end timestamp difference, in days. |
+| `origin_retention_pp` | Both | Origin discharge Ah as percent of baseline. |
+| `nominal_temp_c`, `age_mode`, `storage_soc_pct`, `charge_rate_c`, `discharge_rate_c`, `profile_code`, `aging_v_min`, `aging_v_max` | Conditions + exposure | Assigned parameters from the CFG archive. Publisher zero placeholders for inapplicable SOC, rates and profile are interpreted with aging mode. The calendar voltage limits coincide at the storage voltage. |
+| `log1p_operating_discharge_ah` | Conditions + exposure | `log1p` of the change in `total_q_dischg_cyc_OT_Ah` between the two completed references. A negative change or unusable counter is missing. This is the publisher's operating-temperature discharge counter and can include small discharges in a nominal calendar test. |
+| `operating_temp_offset_c` | Conditions + exposure | Duration-weighted mean of the start/end temperature midpoint minus the nominal aging temperature, among recorded operating segments (`cyc_condition=1`) whose starts and ends fall in the available prefix. Temperature requires finite readings at both endpoints. Missing where no such segment exists. This is a segment-level temperature proxy. |
+
+The two baselines consume the same reference pair in both arms. Persistence carries forward the origin value. Linear trend extrapolates the straight line through the baseline and origin by exactly 21 days. Learned models use only the listed columns. IDs, hardware fields, absolute dates, future timestamps or realized post-cutoff exposures, final counters, stop annotations, publisher SOH, and diagnostics are outside both model input lists.
+
+## Split and fit protocol
+
+- **Specimen holdout.** Three outer folds assign one cell per nominal triplicate to each assessment fold. The proper-training and calibration subsets split the remaining specimens. A seeded half of conditions contributes one development cell to calibration and retains its other development cell for training. Incomplete outcomes can reduce support after assignment. Two inner folds rotate fit specimens within conditions for tuning.
+- **Whole-condition holdout.** Five outer folds assign complete conditions, distributing conditions by aging family. About 20% of development conditions within each family, rounded per family, go to calibration. The rest enter proper training and three inner folds that keep conditions intact. Conditions can share nominal stress values, dates and equipment across roles. This test remains a within-campaign forecast using a day-7 measurement.
+- **Manifest.** The seed is 20261216. Assignments use identifiers and design fields for the cutoff-eligible cohort. Every scored cell has one outer assessment prediction per model and arm in each regime. `inner_fold` identifies where each proper-training cell is validated during model tuning, with missing outcomes subsequently excluded in all roles.
+- **Fitting.** Linear Regression fits an intercept by ordinary least squares. Ridge fits an intercept and tunes a penalty from 0.01, 0.1, 1, 10 and 100. The Gaussian process uses one isotropic Matérn-3/2 kernel with fixed unit signal scale and additive white noise on a training-normalized target. Inner MAE chooses length scale from 0.6, 2.5 and 8.0 and normalized noise variance from 0.03, 0.15 and 0.50. The grid order breaks ties. Numerical median imputation and standardization, categorical encoding, and target normalization are all fitted inside the applicable training fold. Unseen categories map to all-zero indicators. Each fit uses one BLAS thread.
+- **Intervals.** Freeze each fitted predictor before calibration. For nominal 90% symmetric intervals, use sorted absolute calibration errors and the finite-sample rank `ceil((n+1) × 0.9)`. Scores are one per cell in the specimen regime. In the condition regime, take each calibration condition's maximum absolute error and score simultaneous coverage across the observed outcomes in test conditions. Shared equipment, outcome loss, and regime shifts can violate exchangeability, so coverage is empirical. Also report the GP's native two-sided Gaussian 90% observation interval, based on the white-noise kernel and fitted covariance. It does not account for uncertainty in the selected kernel settings.
+- **Scoring.** MAE, RMSE and mean signed error are pooled over the same observed cells. Report equal-condition MAE, paired condition differences and fold, aging-family and condition diagnostics. Report the empirical interval coverage, mean width and interval score. Dependence and the different training sizes preclude treating the two regimes or repeated cells as independent experiments.
+- **Training chronology.** At-cutoff restrictions apply to each assessed cell's input. Models are fitted retrospectively using matured outcomes from the other cells in the same historical campaign. Live deployment before the campaign's first day-7 choices remains unverified.

@@ -1,0 +1,7 @@
+{
+  "clean_records_matched": 27360,
+  "atol_pp": 1e-08,
+  "scored_assessment_cells": 225,
+  "assessment_cells": 228,
+  "development_manifest": "C05 Validation/results/a_manifest.csv"
+}

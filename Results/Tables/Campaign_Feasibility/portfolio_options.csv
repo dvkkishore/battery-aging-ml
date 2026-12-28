@@ -1,0 +1,6 @@
+budget,portfolio,forecast_slots,f3_slots,f4_slots,total_used,unallocated,feasible,notes
+30,Forecasting prioritized,30,0,0,30,0,True,"Finite bands require nine clean, independently usable calibration conditions"
+40,Three pilot decisions,15,16,6,37,3,True,Only a point-forecast and early design pilot; independent validation is still small
+50,Forecasting plus condition-selection pilot,30,16,0,46,4,True,Four slots left; no stand-alone six-slot allocation pilot
+50,Forecasting plus balanced allocation pilot,30,0,6,36,14,True,Fourteen slots left; no stand-alone sixteen-slot F3 pilot
+50,Point forecasting plus variance-aware F4,15,0,40,55,-5,False,Total exceeds 50 when the roles remain disjoint

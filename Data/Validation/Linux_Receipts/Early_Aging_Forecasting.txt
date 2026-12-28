@@ -1,0 +1,94 @@
+KIT Branch 1 PoC end-to-end execution
+Local Debian 12 x86_64 QEMU guest, offline application dependencies
+Command: sh 'Branch 1 PoC/run.sh'
+
+Cross-platform split manifests were identical. Maximum absolute differences in retention pp:
+actual_pp: 0
+prediction_pp: 1.76214598469e-12
+lower_pp: 1.79056769412e-12
+upper_pp: 1.81898940355e-12
+gp_lower_pp: 1.74793512997e-12
+gp_upper_pp: 1.7763568394e-12
+
+Guest command output
+Linux kit-poc 6.1.0-58-cloud-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.194-1 (2026-12-07) x86_64 GNU/Linux
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+Python 3.11.2
+Looking in links: /work/wheels
+Processing ./wheels/numpy-2.3.5-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from -r Branch 1 PoC/requirements.txt (line 1))
+Processing ./wheels/pandas-3.0.1-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (from -r Branch 1 PoC/requirements.txt (line 2))
+Processing ./wheels/scipy-1.16.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r Branch 1 PoC/requirements.txt (line 3))
+Processing ./wheels/scikit_learn-1.7.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r Branch 1 PoC/requirements.txt (line 4))
+Processing ./wheels/matplotlib-3.10.8-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r Branch 1 PoC/requirements.txt (line 5))
+Processing ./wheels/openpyxl-3.1.5-py2.py3-none-any.whl (from -r Branch 1 PoC/requirements.txt (line 6))
+Processing ./wheels/python_dateutil-4.0.0-py3-none-any.whl (from pandas==3.0.1->-r Branch 1 PoC/requirements.txt (line 2))
+Processing ./wheels/joblib-1.6.0-py3-none-any.whl (from scikit-learn==1.7.2->-r Branch 1 PoC/requirements.txt (line 4))
+Processing ./wheels/threadpoolctl-3.8.0-py3-none-any.whl (from scikit-learn==1.7.2->-r Branch 1 PoC/requirements.txt (line 4))
+Processing ./wheels/contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from matplotlib==3.10.8->-r Branch 1 PoC/requirements.txt (line 5))
+Processing ./wheels/cycler-0.12.1-py3-none-any.whl (from matplotlib==3.10.8->-r Branch 1 PoC/requirements.txt (line 5))
+Processing ./wheels/fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from matplotlib==3.10.8->-r Branch 1 PoC/requirements.txt (line 5))
+Processing ./wheels/kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from matplotlib==3.10.8->-r Branch 1 PoC/requirements.txt (line 5))
+Processing ./wheels/packaging-26.4-py3-none-any.whl (from matplotlib==3.10.8->-r Branch 1 PoC/requirements.txt (line 5))
+Processing ./wheels/pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from matplotlib==3.10.8->-r Branch 1 PoC/requirements.txt (line 5))
+Processing ./wheels/pyparsing-3.3.4-py3-none-any.whl (from matplotlib==3.10.8->-r Branch 1 PoC/requirements.txt (line 5))
+Processing ./wheels/et_xmlfile-2.0.0-py3-none-any.whl (from openpyxl==3.1.5->-r Branch 1 PoC/requirements.txt (line 6))
+Processing ./wheels/cloudpickle-3.1.3-py3-none-any.whl (from joblib>=1.2.0->scikit-learn==1.7.2->-r Branch 1 PoC/requirements.txt (line 4))
+Processing ./wheels/tzdata-2026.6-py2.py3-none-any.whl (from python-dateutil>=2.8.2->pandas==3.0.1->-r Branch 1 PoC/requirements.txt (line 2))
+Installing collected packages: tzdata, threadpoolctl, pyparsing, pillow, packaging, numpy, kiwisolver, fonttools, et-xmlfile, cycler, cloudpickle, scipy, python-dateutil, openpyxl, joblib, contourpy, scikit-learn, pandas, matplotlib
+
+Successfully installed cloudpickle-3.1.3 contourpy-1.3.3 cycler-0.12.1 et-xmlfile-2.0.0 fonttools-4.69.1 joblib-1.6.0 kiwisolver-1.5.1 matplotlib-3.10.8 numpy-2.3.5 openpyxl-3.1.5 packaging-26.4 pandas-3.0.1 pillow-13.0.0 pyparsing-3.3.4 python-dateutil-4.0.0 scikit-learn-1.7.2 scipy-1.16.3 threadpoolctl-3.8.0 tzdata-2026.6
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+{'numpy': '2.3.5', 'pandas': '3.0.1', 'scipy': '1.16.3', 'sklearn': '1.7.2', 'matplotlib': '3.10.8'}
+age_mode  status                          
+calendar  scored                               48
+cycle     no_comparable_followup_in_window      3
+          scored                              141
+profile   scored                               36
+specimen outer fold 1 completed
+specimen outer fold 2 completed
+specimen outer fold 3 completed
+condition outer fold 1 completed
+condition outer fold 2 completed
+condition outer fold 3 completed
+condition outer fold 4 completed
+condition outer fold 5 completed
+   regime           input_arm             model  n_specimens  n_conditions  mae_pp  rmse_pp  bias_pp  condition_macro_mae_pp
+ specimen           reference       persistence          225            76  5.6308   8.6541   5.6308                  5.8159
+ specimen           reference      linear_trend          225            76  5.0072   7.4963  -4.1946                  5.1131
+ specimen           reference linear_regression          225            76  1.9948   4.3641   0.0061                  2.0050
+ specimen           reference             ridge          225            76  1.9943   4.3598   0.0073                  2.0045
+ specimen           reference  gaussian_process          225            76  1.9217   3.8570   0.0171                  1.9837
+ specimen conditions_exposure       persistence          225            76  5.6308   8.6541   5.6308                  5.8159
+ specimen conditions_exposure      linear_trend          225            76  5.0072   7.4963  -4.1946                  5.1131
+ specimen conditions_exposure linear_regression          225            76  2.2370   3.8889   0.0033                  2.2794
+ specimen conditions_exposure             ridge          225            76  2.2839   3.9324   0.0077                  2.3135
+ specimen conditions_exposure  gaussian_process          225            76  1.1950   2.4065   0.0113                  1.2916
+condition           reference       persistence          225            76  5.6308   8.6541   5.6308                  5.8159
+condition           reference      linear_trend          225            76  5.0072   7.4963  -4.1946                  5.1131
+condition           reference linear_regression          225            76  2.1307   4.4225  -0.1693                  2.1844
+condition           reference             ridge          225            76  2.1810   4.4609  -0.1384                  2.2385
+condition           reference  gaussian_process          225            76  2.1821   4.2112  -0.1360                  2.2408
+condition conditions_exposure       persistence          225            76  5.6308   8.6541   5.6308                  5.8159
+condition conditions_exposure      linear_trend          225            76  5.0072   7.4963  -4.1946                  5.1131
+condition conditions_exposure linear_regression          225            76  3.1060   4.8433  -0.2218                  3.2360
+condition conditions_exposure             ridge          225            76  2.7780   4.7913  -0.5984                  2.8959
+condition conditions_exposure  gaussian_process          225            76  2.1255   4.1375   0.3193                  2.2640
+test_dropping_all_future_rows_preserves_inputs (test_workflow.PocTests.test_dropping_all_future_rows_preserves_inputs) ... ok
+test_paired_predictions_and_baseline_formula (test_workflow.PocTests.test_paired_predictions_and_baseline_formula) ... ok
+test_pinned_cohort_and_target (test_workflow.PocTests.test_pinned_cohort_and_target) ... ok
+test_reported_metrics_match_predictions (test_workflow.PocTests.test_reported_metrics_match_predictions) ... ok
+test_split_reproducibility_and_disjoint_roles (test_workflow.PocTests.test_split_reproducibility_and_disjoint_roles) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 13.814s
+
+OK
+workflow_exit=0

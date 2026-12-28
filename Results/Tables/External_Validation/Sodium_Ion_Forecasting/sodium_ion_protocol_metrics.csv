@@ -1,0 +1,6 @@
+protocol,model,archive_specimens,origin_eligible,forecast_rows,unobserved_among_forecast,condition_groups_scored,macro_condition_mae_pp,documented_cid_archive,documented_cid_origin_eligible,documented_cid_no_origin,documented_cid_no_followup,n_scored,mae_pp,rmse_pp,bias_pp,native_interval_n,native_coverage,native_width_pp,native_interval_score_pp
+calendar,persistence,12,12,12,0,4,0.36899669934206264,0,0,0,0,12,0.3689966993420626,0.39828928159783383,0.3428182020467858,0,,,
+cycling,gaussian_process,48,24,24,1,8,0.8374350553392536,20,9,11,0,23,0.8035427489231476,0.9881443951467114,0.08595051719474982,23,0.9130434782608695,2.9219051888677,3.896507000976689
+cycling,linear_regression,48,24,24,1,8,0.5773457044870322,20,9,11,0,23,0.5692486718967049,0.6734850183135875,-0.05479652344764929,0,,,
+cycling,persistence,48,24,24,1,8,0.5102482044947063,20,9,11,0,23,0.5080356635456269,0.6775101475377296,0.3702384516647365,0,,,
+room_temperature,persistence,19,16,16,0,5,2.0273499507392865,0,0,0,0,16,2.2077479587195246,2.809222574758114,2.154619030752592,0,,,

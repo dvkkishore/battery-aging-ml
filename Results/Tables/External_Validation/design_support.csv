@@ -1,0 +1,7 @@
+dataset,f3,f4,complete_conditions,conditions_with_two,conditions_with_three,detail
+bahrke_calendar,True,False,8.0,8.0,7.0,Retrospective complete-pool calendar benchmark with reserved cells or conditions
+isu_short,False,False,,,,One cycling condition or no verified numerical protocol-to-cell join in the approved summaries
+isu_weekly,False,False,,,,One cycling condition or no verified numerical protocol-to-cell join in the approved summaries
+stroebl_calendar_stage1,True,True,11.0,11.0,10.0,Retrospective complete-pool calendar benchmark with reserved cells or conditions
+stroebl_calendar_stage2,True,False,7.0,7.0,7.0,Retrospective complete-pool calendar benchmark with reserved cells or conditions
+stroebl_cycle,False,False,,,,One cycling condition or no verified numerical protocol-to-cell join in the approved summaries

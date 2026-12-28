@@ -1,0 +1,280 @@
+{
+  "files": [
+    {
+      "id": 43754763,
+      "name": "Valid_cells.csv",
+      "size": 1727,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/43754763",
+      "supplied_md5": "88e4a2a884c436831b6b5f1274409bad",
+      "computed_md5": "88e4a2a884c436831b6b5f1274409bad",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 43754835,
+      "name": "process_data.py",
+      "size": 9769,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/43754835",
+      "supplied_md5": "ccb61a35ffb6f2e17b2d55b336f170c8",
+      "computed_md5": "ccb61a35ffb6f2e17b2d55b336f170c8",
+      "mimetype": "text/x-python"
+    },
+    {
+      "id": 43754898,
+      "name": "README_V2.0.pdf",
+      "size": 640953,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/43754898",
+      "supplied_md5": "c03da9a1a3499989d2cdb655b41d4d0b",
+      "computed_md5": "c03da9a1a3499989d2cdb655b41d4d0b",
+      "mimetype": "application/pdf"
+    },
+    {
+      "id": 43755582,
+      "name": "capacity_fade.zip",
+      "size": 140256,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/43755582",
+      "supplied_md5": "a25a6f717d51992f30abbb3d9046909f",
+      "computed_md5": "a25a6f717d51992f30abbb3d9046909f",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 43755588,
+      "name": "Q_interpolated.zip",
+      "size": 47797453,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/43755588",
+      "supplied_md5": "e4402a8a8537956880c2349f2531b358",
+      "computed_md5": "e4402a8a8537956880c2349f2531b358",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 43756491,
+      "name": "RPT_json.zip",
+      "size": 929406930,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/43756491",
+      "supplied_md5": "36331bf80f21d00e19a9a45095f542e8",
+      "computed_md5": "36331bf80f21d00e19a9a45095f542e8",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 43777470,
+      "name": "Cycling_json.zip",
+      "size": 10208088439,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/43777470",
+      "supplied_md5": "27ac156b31f7c35d4f27a78267c0dd56",
+      "computed_md5": "27ac156b31f7c35d4f27a78267c0dd56",
+      "mimetype": "undefined"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 15203062,
+      "full_name": "Adam Thelen",
+      "first_name": "Adam",
+      "last_name": "Thelen",
+      "is_active": true,
+      "url_name": "Adam_Thelen",
+      "orcid_id": "0000-0001-5443-3678"
+    },
+    {
+      "id": 16792093,
+      "full_name": "Tingkai Li",
+      "first_name": "Tingkai",
+      "last_name": "Li",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0003-1934-1000"
+    },
+    {
+      "id": 16792094,
+      "full_name": "Jinqiang Liu",
+      "first_name": "Jinqiang",
+      "last_name": "Liu",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0002-1106-6473"
+    },
+    {
+      "id": 16792095,
+      "full_name": "Chad Tischer",
+      "first_name": "Chad",
+      "last_name": "Tischer",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 16792105,
+      "full_name": "Chao Hu",
+      "first_name": "Chao",
+      "last_name": "Hu",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0001-9228-7675"
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://iastate.figshare.com/articles/dataset/_b_ISU-ILCC_Battery_Aging_Dataset_b_/22582234",
+  "download_disabled": false,
+  "description": "<p dir=\"ltr\">The ISU-ILCC battery aging dataset was collected jointly by the System Reliability and Safety Laboratory at Iowa State University (ISU), now the Reliability Engineering and Informatics Laboratory (REIL) at the University of Connecticut, and Iowa Lakes Community College (ILCC). The dataset is designed to study the dependency of battery capacity fade from three stress factors: charge rate, discharge rate, and depth of discharge. The dataset contains cycle aging data from 251 lithium-ion (Li-ion) polymer cells (also called lithium polymer cells) cycled under 63 unique conditions. The current release contains 238 cells; the other 12 cells have not completed the testing (data from those cells will be included in a future release).</p><p dir=\"ltr\">We would also like to acknowledge Zihao Zhou and Dr. David Howey from the Department of Engineering Science at the University of Oxford for their contributions to this publication.</p><p dir=\"ltr\">Change log: Release 2.0 folders added and readme file revised 12/2023.</p>",
+  "funding": "20-IEC-018",
+  "funding_list": [
+    {
+      "id": 23948562,
+      "title": "20-IEC-018",
+      "grant_code": "",
+      "funder_name": null,
+      "is_user_defined": 1
+    },
+    {
+      "id": 23948565,
+      "title": "ECCS-2015710",
+      "grant_code": "",
+      "funder_name": null,
+      "is_user_defined": 1
+    }
+  ],
+  "version": 2,
+  "status": "public",
+  "size": 11186085527,
+  "created_date": "2023-12-21T14:03:15Z",
+  "modified_date": "2023-12-21T14:03:15Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "tags": [
+    "battery",
+    "aging",
+    "dataset",
+    "lithium-ion",
+    "degradation",
+    "NMC",
+    "Gr",
+    "graphite",
+    "nickel-manganese-cobalt",
+    "prognostics",
+    "diagnostics",
+    "statistical learning",
+    "machine learning",
+    "early life prediction",
+    "lifetime prediction",
+    "prediction",
+    "trajectory prediction"
+  ],
+  "keywords": [
+    "battery",
+    "aging",
+    "dataset",
+    "lithium-ion",
+    "degradation",
+    "NMC",
+    "Gr",
+    "graphite",
+    "nickel-manganese-cobalt",
+    "prognostics",
+    "diagnostics",
+    "statistical learning",
+    "machine learning",
+    "early life prediction",
+    "lifetime prediction",
+    "prediction",
+    "trajectory prediction"
+  ],
+  "categories": [
+    {
+      "id": 26761,
+      "title": "Energy generation, conversion and storage (excl. chemical and electrical)",
+      "parent_id": 26752,
+      "path": "/26212/26752/26761",
+      "source_id": "401703",
+      "taxonomy_id": 100
+    },
+    {
+      "id": 26257,
+      "title": "Hybrid and electric vehicles and powertrains",
+      "parent_id": 26242,
+      "path": "/26212/26242/26257",
+      "source_id": "400205",
+      "taxonomy_id": 100
+    },
+    {
+      "id": 29890,
+      "title": "Statistical data science",
+      "parent_id": 29866,
+      "path": "/29746/29866/29890",
+      "source_id": "490508",
+      "taxonomy_id": 100
+    },
+    {
+      "id": 26314,
+      "title": "Electrochemical energy storage and conversion",
+      "parent_id": 26302,
+      "path": "/26212/26302/26314",
+      "source_id": "400404",
+      "taxonomy_id": 100
+    },
+    {
+      "id": 26860,
+      "title": "Other engineering not elsewhere classified",
+      "parent_id": 26848,
+      "path": "/26212/26848/26860",
+      "source_id": "409999",
+      "taxonomy_id": 100
+    }
+  ],
+  "references": [
+    "https://doi.org/10.48550/arXiv.2307.08382"
+  ],
+  "has_linked_file": false,
+  "citation": "Thelen, Adam; Li, Tingkai; Liu, Jinqiang; Tischer, Chad; Hu, Chao (2023). ISU-ILCC Battery Aging Dataset. Iowa State University. Dataset. https://doi.org/10.25380/iastate.22582234.v2",
+  "related_materials": [
+    {
+      "id": 144279924,
+      "identifier": "10.48550/arXiv.2307.08382",
+      "title": "Predicting Battery Lifetime Under Varying Usage Conditions from Early Aging Data",
+      "relation": "IsReferencedBy",
+      "identifier_type": "DOI",
+      "is_linkout": false,
+      "link": "https://doi.org/10.48550/arXiv.2307.08382"
+    }
+  ],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 22582234,
+  "title": "<b>ISU-ILCC Battery Aging Dataset</b>",
+  "doi": "10.25380/iastate.22582234.v2",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/22582234",
+  "published_date": "2023-12-21T14:03:15Z",
+  "thumb": "https://s3-eu-west-1.amazonaws.com/ppreviews-iastate-102928219393484/43754898/thumb.png",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": 12034,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/22582234",
+  "url_public_api": "https://api.figshare.com/v2/articles/22582234",
+  "url_private_html": "https://figshare.com/account/articles/22582234",
+  "url_public_html": "https://iastate.figshare.com/articles/dataset/_b_ISU-ILCC_Battery_Aging_Dataset_b_/22582234",
+  "timeline": {
+    "posted": "2023-12-21T14:03:15",
+    "firstOnline": "2023-08-07"
+  },
+  "resource_title": null,
+  "resource_doi": null
+}

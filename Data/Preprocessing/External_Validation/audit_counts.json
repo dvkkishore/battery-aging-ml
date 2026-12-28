@@ -1,0 +1,50 @@
+[
+  {
+    "dataset": "bahrke_calendar",
+    "acquired_specimens": 24,
+    "scored": 23,
+    "conditions": 8,
+    "status": {
+      "scored": 23,
+      "missing_origin": 1
+    }
+  },
+  {
+    "dataset": "isu_short",
+    "acquired_specimens": 179,
+    "scored": 179,
+    "conditions": 45,
+    "status": {
+      "scored": 179
+    }
+  },
+  {
+    "dataset": "isu_weekly",
+    "acquired_specimens": 72,
+    "scored": 71,
+    "conditions": 18,
+    "status": {
+      "scored": 71,
+      "missing_followup": 1
+    }
+  },
+  {
+    "dataset": "stroebl_calendar",
+    "acquired_specimens": 66,
+    "scored": 53,
+    "conditions": 18,
+    "status": {
+      "scored": 53,
+      "missing_origin": 13
+    }
+  },
+  {
+    "dataset": "stroebl_cycle",
+    "acquired_specimens": 3,
+    "scored": 0,
+    "conditions": 0,
+    "status": {
+      "cycling_archive_audit_only": 3
+    }
+  }
+]

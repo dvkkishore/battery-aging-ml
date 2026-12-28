@@ -1,0 +1,384 @@
+{
+  "input_stresses": {
+    "capacity_noise": [
+      [
+        0.05,
+        0.1,
+        0.25,
+        0.5,
+        1,
+        2
+      ],
+      "% reading SD",
+      8
+    ],
+    "capacity_common_gain": [
+      [
+        0.25,
+        0.5,
+        1,
+        2,
+        4
+      ],
+      "% reading",
+      2
+    ],
+    "origin_capacity_bias": [
+      [
+        0.1,
+        0.25,
+        0.5,
+        1,
+        2
+      ],
+      "% reading",
+      2
+    ],
+    "capacity_linear_drift": [
+      [
+        0.5,
+        1,
+        2,
+        4,
+        8
+      ],
+      "% per 28 d",
+      2
+    ],
+    "capacity_quantization": [
+      [
+        1,
+        5,
+        10,
+        20,
+        50
+      ],
+      "mAh full step",
+      1
+    ],
+    "thermal_noise": [
+      [
+        0.25,
+        0.5,
+        1,
+        2,
+        4
+      ],
+      "\u00b0C SD",
+      8
+    ],
+    "thermal_bias": [
+      [
+        0.25,
+        0.5,
+        1,
+        2,
+        4
+      ],
+      "\u00b0C",
+      2
+    ],
+    "thermal_quantization": [
+      [
+        0.25,
+        1,
+        2,
+        4
+      ],
+      "\u00b0C full step",
+      1
+    ],
+    "throughput_gain": [
+      [
+        1,
+        5,
+        10,
+        20,
+        40
+      ],
+      "% reading",
+      2
+    ],
+    "time_quantization": [
+      [
+        1,
+        6,
+        12,
+        24
+      ],
+      "h full step",
+      1
+    ],
+    "optional_missing": [
+      [
+        0.1,
+        0.25,
+        0.5,
+        1
+      ],
+      "fraction masked",
+      8
+    ],
+    "cold_thermal_outage": [
+      [
+        1
+      ],
+      "mask cold settings",
+      1
+    ],
+    "latest_reference_missing": [
+      [
+        0.1,
+        0.25,
+        0.5,
+        1
+      ],
+      "fraction masked",
+      8
+    ]
+  },
+  "reference_label_stresses": {
+    "reference_independent_noise": [
+      [
+        0.05,
+        0.1,
+        0.25,
+        0.5,
+        1,
+        2
+      ],
+      "% reading SD",
+      8
+    ],
+    "reference_common_gain": [
+      [
+        0.25,
+        0.5,
+        1,
+        2,
+        4
+      ],
+      "% reading",
+      2
+    ],
+    "followup_reference_bias": [
+      [
+        0.1,
+        0.25,
+        0.5,
+        1,
+        2
+      ],
+      "% reading",
+      2
+    ],
+    "followup_reference_drift": [
+      [
+        0.5,
+        1,
+        2,
+        4,
+        8
+      ],
+      "% per 28 d",
+      2
+    ]
+  },
+  "decision_anchor_levels": {
+    "capacity_noise": 0.1,
+    "capacity_common_gain": 0.5,
+    "origin_capacity_bias": 0.25,
+    "capacity_linear_drift": 0.5,
+    "capacity_quantization": 10,
+    "thermal_noise": 0.5,
+    "thermal_bias": 0.5,
+    "thermal_quantization": 1,
+    "throughput_gain": 10,
+    "time_quantization": 6,
+    "optional_missing": 0.25,
+    "cold_thermal_outage": 1,
+    "latest_reference_missing": 0.25
+  },
+  "combined_recipes_in_order": {
+    "capacity_joint": [
+      [
+        "capacity_noise",
+        0.1
+      ],
+      [
+        "origin_capacity_bias",
+        0.25
+      ],
+      [
+        "capacity_linear_drift",
+        0.5
+      ],
+      [
+        "capacity_quantization",
+        10
+      ],
+      [
+        "time_quantization",
+        6
+      ]
+    ],
+    "instrument_joint": [
+      [
+        "capacity_noise",
+        0.1
+      ],
+      [
+        "origin_capacity_bias",
+        0.25
+      ],
+      [
+        "capacity_linear_drift",
+        0.5
+      ],
+      [
+        "capacity_quantization",
+        10
+      ],
+      [
+        "time_quantization",
+        6
+      ],
+      [
+        "thermal_bias",
+        0.5
+      ],
+      [
+        "throughput_gain",
+        10
+      ],
+      [
+        "optional_missing",
+        0.25
+      ]
+    ],
+    "outage_joint": [
+      [
+        "capacity_noise",
+        0.1
+      ],
+      [
+        "origin_capacity_bias",
+        0.25
+      ],
+      [
+        "capacity_linear_drift",
+        0.5
+      ],
+      [
+        "capacity_quantization",
+        10
+      ],
+      [
+        "time_quantization",
+        6
+      ],
+      [
+        "thermal_bias",
+        0.5
+      ],
+      [
+        "throughput_gain",
+        10
+      ],
+      [
+        "optional_missing",
+        0.25
+      ],
+      [
+        "latest_reference_missing",
+        0.25
+      ]
+    ],
+    "outage_joint_recalibrated": [
+      [
+        "capacity_noise",
+        0.1
+      ],
+      [
+        "origin_capacity_bias",
+        0.25
+      ],
+      [
+        "capacity_linear_drift",
+        0.5
+      ],
+      [
+        "capacity_quantization",
+        10
+      ],
+      [
+        "time_quantization",
+        6
+      ],
+      [
+        "thermal_bias",
+        0.5
+      ],
+      [
+        "throughput_gain",
+        10
+      ],
+      [
+        "optional_missing",
+        0.25
+      ],
+      [
+        "latest_reference_missing",
+        0.25
+      ]
+    ]
+  },
+  "seed_scheme": "C05C single factors; disjoint combined assessment/calibration seeds",
+  "draw_pairing": "stress realization = development draw modulo available realizations",
+  "models": [
+    [
+      "persistence",
+      "last_reference"
+    ],
+    [
+      "linear_regression",
+      "references"
+    ],
+    [
+      "gaussian_process",
+      "last_reference"
+    ],
+    [
+      "gaussian_process",
+      "references"
+    ],
+    [
+      "gaussian_process",
+      "references_conditions"
+    ],
+    [
+      "gaussian_process",
+      "references_conditions_throughput"
+    ],
+    [
+      "gaussian_process",
+      "full"
+    ],
+    [
+      "gaussian_process",
+      "full_minus_references"
+    ],
+    [
+      "gaussian_process",
+      "full_minus_conditions"
+    ],
+    [
+      "gaussian_process",
+      "full_minus_throughput"
+    ],
+    [
+      "gaussian_process",
+      "full_minus_thermal"
+    ]
+  ]
+}

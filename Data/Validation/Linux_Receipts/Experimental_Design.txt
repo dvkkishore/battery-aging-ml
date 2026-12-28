@@ -1,0 +1,61 @@
+Branch 2 end-to-end execution
+Local Debian 12 x86-64 QEMU guest, offline application dependencies
+Command: sh 'Branch 2 PoC/run.sh'
+
+Cross-platform source hashes, allocation identities and pool manifests match. Maximum numeric differences:
+f3_predictions.csv reserved_mean_pp: 0
+f3_predictions.csv prediction_pp: 1.98951966013e-13
+f3_scores.csv mae_pp: 4.57411886146e-14
+f3_scores.csv rmse_pp: 3.28626015289e-14
+f3_scores.csv fraction_prior_variance_removed: 3.33066907388e-16
+f4_scores.csv estimate_pp: 0
+f4_scores.csv reserved_contrast_pp: 0
+f4_scores.csv error_pp: 0
+f4_scores.csv predictive_low_pp: 0
+f4_scores.csv predictive_high_pp: 0
+
+Guest command output
+Linux kit-branch2 6.1.0-58-cloud-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.194-1 (2026-12-07) x86_64 GNU/Linux
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+Python 3.11.2
+Looking in links: /work/wheels
+Processing ./wheels/numpy-2.3.5-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from -r Branch 2 PoC/requirements.txt (line 1))
+Processing ./wheels/pandas-3.0.1-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (from -r Branch 2 PoC/requirements.txt (line 2))
+Processing ./wheels/scipy-1.16.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r Branch 2 PoC/requirements.txt (line 3))
+Processing ./wheels/matplotlib-3.10.8-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r Branch 2 PoC/requirements.txt (line 4))
+Processing ./wheels/threadpoolctl-3.8.0-py3-none-any.whl (from -r Branch 2 PoC/requirements.txt (line 5))
+Processing ./wheels/python_dateutil-4.0.0-py3-none-any.whl (from pandas==3.0.1->-r Branch 2 PoC/requirements.txt (line 2))
+Processing ./wheels/contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from matplotlib==3.10.8->-r Branch 2 PoC/requirements.txt (line 4))
+Processing ./wheels/cycler-0.12.1-py3-none-any.whl (from matplotlib==3.10.8->-r Branch 2 PoC/requirements.txt (line 4))
+Processing ./wheels/fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from matplotlib==3.10.8->-r Branch 2 PoC/requirements.txt (line 4))
+Processing ./wheels/kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from matplotlib==3.10.8->-r Branch 2 PoC/requirements.txt (line 4))
+Processing ./wheels/packaging-26.4-py3-none-any.whl (from matplotlib==3.10.8->-r Branch 2 PoC/requirements.txt (line 4))
+Processing ./wheels/pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from matplotlib==3.10.8->-r Branch 2 PoC/requirements.txt (line 4))
+Processing ./wheels/pyparsing-3.3.4-py3-none-any.whl (from matplotlib==3.10.8->-r Branch 2 PoC/requirements.txt (line 4))
+Processing ./wheels/tzdata-2026.6-py2.py3-none-any.whl (from python-dateutil>=2.8.2->pandas==3.0.1->-r Branch 2 PoC/requirements.txt (line 2))
+Installing collected packages: tzdata, threadpoolctl, pyparsing, pillow, packaging, numpy, kiwisolver, fonttools, cycler, scipy, python-dateutil, contourpy, pandas, matplotlib
+
+Successfully installed contourpy-1.3.3 cycler-0.12.1 fonttools-4.69.1 kiwisolver-1.5.1 matplotlib-3.10.8 numpy-2.3.5 packaging-26.4 pandas-3.0.1 pillow-13.0.0 pyparsing-3.3.4 python-dateutil-4.0.0 scipy-1.16.3 threadpoolctl-3.8.0 tzdata-2026.6
+C04A finite-pool replay complete
+C04B replay and Klick feasibility screen complete
+Reports and figures written to /work/Branch 2 PoC/results
+test_f3_delayed_prediction_inputs_and_pending_limit (test_replays.ReplayTests.test_f3_delayed_prediction_inputs_and_pending_limit) ... ok
+test_f3_identical_reserves_anchors_and_cost (test_replays.ReplayTests.test_f3_identical_reserves_anchors_and_cost) ... ok
+test_f3_information_and_scores (test_replays.ReplayTests.test_f3_information_and_scores) ... ok
+test_f4_fixed_panel_and_historical_donors (test_replays.ReplayTests.test_f4_fixed_panel_and_historical_donors) ... ok
+test_f4_reserved_scores_and_matched_budgets (test_replays.ReplayTests.test_f4_reserved_scores_and_matched_budgets) ... ok
+test_pools_and_missing_outcomes (test_replays.ReplayTests.test_pools_and_missing_outcomes) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 33.361s
+
+OK
+workflow_exit=0

@@ -1,0 +1,225 @@
+regime,outer_fold,input_arm,model,parameters,inner_mae_pp,selected
+specimen,0,reference,ridge,0.01,2.4210878538652825,False
+specimen,0,reference,ridge,0.1,2.420472490982675,False
+specimen,0,reference,ridge,1,2.416452192520618,True
+specimen,0,reference,ridge,10,2.6616196455734427,False
+specimen,0,reference,ridge,100,4.326552869695429,False
+specimen,0,reference,gaussian_process,"(0.6, 0.03)",3.2824147278240425,False
+specimen,0,reference,gaussian_process,"(0.6, 0.15)",3.276939131808875,False
+specimen,0,reference,gaussian_process,"(0.6, 0.5)",3.4470246405875113,False
+specimen,0,reference,gaussian_process,"(2.5, 0.03)",2.5855339260705583,False
+specimen,0,reference,gaussian_process,"(2.5, 0.15)",2.5281362707433623,False
+specimen,0,reference,gaussian_process,"(2.5, 0.5)",2.6220159197544426,False
+specimen,0,reference,gaussian_process,"(8.0, 0.03)",2.2473132852952244,True
+specimen,0,reference,gaussian_process,"(8.0, 0.15)",2.3739104073825392,False
+specimen,0,reference,gaussian_process,"(8.0, 0.5)",2.907384293563882,False
+specimen,0,conditions_exposure,ridge,0.01,2.7705844409799476,False
+specimen,0,conditions_exposure,ridge,0.1,2.7404869082468974,False
+specimen,0,conditions_exposure,ridge,1,2.65651714445613,True
+specimen,0,conditions_exposure,ridge,10,2.7163638858377124,False
+specimen,0,conditions_exposure,ridge,100,3.4999042543719763,False
+specimen,0,conditions_exposure,gaussian_process,"(0.6, 0.03)",4.680395771941894,False
+specimen,0,conditions_exposure,gaussian_process,"(0.6, 0.15)",4.839408178283118,False
+specimen,0,conditions_exposure,gaussian_process,"(0.6, 0.5)",5.175730620889975,False
+specimen,0,conditions_exposure,gaussian_process,"(2.5, 0.03)",1.9106223074712965,False
+specimen,0,conditions_exposure,gaussian_process,"(2.5, 0.15)",1.9905328005566858,False
+specimen,0,conditions_exposure,gaussian_process,"(2.5, 0.5)",2.259245172682279,False
+specimen,0,conditions_exposure,gaussian_process,"(8.0, 0.03)",1.6693370622530708,True
+specimen,0,conditions_exposure,gaussian_process,"(8.0, 0.15)",1.9606200265877973,False
+specimen,0,conditions_exposure,gaussian_process,"(8.0, 0.5)",2.4156688634160375,False
+specimen,1,reference,ridge,0.01,1.8721871084882995,True
+specimen,1,reference,ridge,0.1,1.8748071135703004,False
+specimen,1,reference,ridge,1,1.9021304217510417,False
+specimen,1,reference,ridge,10,2.2264249225915074,False
+specimen,1,reference,ridge,100,3.8991260933013825,False
+specimen,1,reference,gaussian_process,"(0.6, 0.03)",2.436082105982458,False
+specimen,1,reference,gaussian_process,"(0.6, 0.15)",2.5064945652078907,False
+specimen,1,reference,gaussian_process,"(0.6, 0.5)",2.7936606221886997,False
+specimen,1,reference,gaussian_process,"(2.5, 0.03)",1.7607579431247655,True
+specimen,1,reference,gaussian_process,"(2.5, 0.15)",1.8950160688476767,False
+specimen,1,reference,gaussian_process,"(2.5, 0.5)",2.1708805906296096,False
+specimen,1,reference,gaussian_process,"(8.0, 0.03)",1.7920295663545631,False
+specimen,1,reference,gaussian_process,"(8.0, 0.15)",1.9449681789850355,False
+specimen,1,reference,gaussian_process,"(8.0, 0.5)",2.5083973002829536,False
+specimen,1,conditions_exposure,ridge,0.01,2.332109272919505,False
+specimen,1,conditions_exposure,ridge,0.1,2.294417378108451,False
+specimen,1,conditions_exposure,ridge,1,2.255117962546182,True
+specimen,1,conditions_exposure,ridge,10,2.2785705158445264,False
+specimen,1,conditions_exposure,ridge,100,3.1399587050442763,False
+specimen,1,conditions_exposure,gaussian_process,"(0.6, 0.03)",4.226858343013055,False
+specimen,1,conditions_exposure,gaussian_process,"(0.6, 0.15)",4.374463006178804,False
+specimen,1,conditions_exposure,gaussian_process,"(0.6, 0.5)",4.676812491589854,False
+specimen,1,conditions_exposure,gaussian_process,"(2.5, 0.03)",1.4435495522649762,True
+specimen,1,conditions_exposure,gaussian_process,"(2.5, 0.15)",1.5723787004585092,False
+specimen,1,conditions_exposure,gaussian_process,"(2.5, 0.5)",1.9434139486256092,False
+specimen,1,conditions_exposure,gaussian_process,"(8.0, 0.03)",1.44427751742978,False
+specimen,1,conditions_exposure,gaussian_process,"(8.0, 0.15)",1.7350068695686174,False
+specimen,1,conditions_exposure,gaussian_process,"(8.0, 0.5)",2.2056609624809393,False
+specimen,2,reference,ridge,0.01,1.7432629213104676,True
+specimen,2,reference,ridge,0.1,1.7458236185209697,False
+specimen,2,reference,ridge,1,1.776053964492174,False
+specimen,2,reference,ridge,10,2.135499423615696,False
+specimen,2,reference,ridge,100,3.663681230037286,False
+specimen,2,reference,gaussian_process,"(0.6, 0.03)",3.012332473292651,False
+specimen,2,reference,gaussian_process,"(0.6, 0.15)",3.0369663970417204,False
+specimen,2,reference,gaussian_process,"(0.6, 0.5)",3.176289262804938,False
+specimen,2,reference,gaussian_process,"(2.5, 0.03)",1.9506542724910099,False
+specimen,2,reference,gaussian_process,"(2.5, 0.15)",1.9194976159620627,False
+specimen,2,reference,gaussian_process,"(2.5, 0.5)",2.0817780170159663,False
+specimen,2,reference,gaussian_process,"(8.0, 0.03)",1.7619835228501197,True
+specimen,2,reference,gaussian_process,"(8.0, 0.15)",1.8714094242813661,False
+specimen,2,reference,gaussian_process,"(8.0, 0.5)",2.397433286802446,False
+specimen,2,conditions_exposure,ridge,0.01,2.102766508618537,False
+specimen,2,conditions_exposure,ridge,0.1,2.0838552900479312,False
+specimen,2,conditions_exposure,ridge,1,2.0725768314191626,True
+specimen,2,conditions_exposure,ridge,10,2.2668606337237405,False
+specimen,2,conditions_exposure,ridge,100,3.0849757739265624,False
+specimen,2,conditions_exposure,gaussian_process,"(0.6, 0.03)",4.765982672902646,False
+specimen,2,conditions_exposure,gaussian_process,"(0.6, 0.15)",4.844976295148389,False
+specimen,2,conditions_exposure,gaussian_process,"(0.6, 0.5)",5.011964361834406,False
+specimen,2,conditions_exposure,gaussian_process,"(2.5, 0.03)",1.6330017224544147,False
+specimen,2,conditions_exposure,gaussian_process,"(2.5, 0.15)",1.6662638069610802,False
+specimen,2,conditions_exposure,gaussian_process,"(2.5, 0.5)",1.9953945815898155,False
+specimen,2,conditions_exposure,gaussian_process,"(8.0, 0.03)",1.462672686472096,True
+specimen,2,conditions_exposure,gaussian_process,"(8.0, 0.15)",1.6696764670260151,False
+specimen,2,conditions_exposure,gaussian_process,"(8.0, 0.5)",2.1393804419634663,False
+condition,0,reference,ridge,0.01,3.020082291012729,True
+condition,0,reference,ridge,0.1,3.0216049094218915,False
+condition,0,reference,ridge,1,3.03692530623544,False
+condition,0,reference,ridge,10,3.275150350964911,False
+condition,0,reference,ridge,100,4.717571660518004,False
+condition,0,reference,gaussian_process,"(0.6, 0.03)",4.330300140321356,False
+condition,0,reference,gaussian_process,"(0.6, 0.15)",4.421379883995106,False
+condition,0,reference,gaussian_process,"(0.6, 0.5)",4.56556022458188,False
+condition,0,reference,gaussian_process,"(2.5, 0.03)",2.834774032090366,False
+condition,0,reference,gaussian_process,"(2.5, 0.15)",2.8618471170244653,False
+condition,0,reference,gaussian_process,"(2.5, 0.5)",2.9905083141811586,False
+condition,0,reference,gaussian_process,"(8.0, 0.03)",2.78094392473602,True
+condition,0,reference,gaussian_process,"(8.0, 0.15)",2.8523389762903872,False
+condition,0,reference,gaussian_process,"(8.0, 0.5)",3.1708838855028327,False
+condition,0,conditions_exposure,ridge,0.01,5.500899108167063,False
+condition,0,conditions_exposure,ridge,0.1,5.037132350559703,False
+condition,0,conditions_exposure,ridge,1,4.536237720830547,False
+condition,0,conditions_exposure,ridge,10,4.022664544281352,True
+condition,0,conditions_exposure,ridge,100,4.287304293053473,False
+condition,0,conditions_exposure,gaussian_process,"(0.6, 0.03)",6.612917628938967,False
+condition,0,conditions_exposure,gaussian_process,"(0.6, 0.15)",6.703437270290174,False
+condition,0,conditions_exposure,gaussian_process,"(0.6, 0.5)",6.90745464917944,False
+condition,0,conditions_exposure,gaussian_process,"(2.5, 0.03)",2.9338710417089593,True
+condition,0,conditions_exposure,gaussian_process,"(2.5, 0.15)",3.021879892725701,False
+condition,0,conditions_exposure,gaussian_process,"(2.5, 0.5)",3.1942753813660576,False
+condition,0,conditions_exposure,gaussian_process,"(8.0, 0.03)",3.251922761685755,False
+condition,0,conditions_exposure,gaussian_process,"(8.0, 0.15)",3.3771601939513904,False
+condition,0,conditions_exposure,gaussian_process,"(8.0, 0.5)",3.4426318871644916,False
+condition,1,reference,ridge,0.01,2.869621503224622,True
+condition,1,reference,ridge,0.1,2.8705636826970338,False
+condition,1,reference,ridge,1,2.88117571576634,False
+condition,1,reference,ridge,10,2.9906094502164358,False
+condition,1,reference,ridge,100,4.250664556973008,False
+condition,1,reference,gaussian_process,"(0.6, 0.03)",4.343660241128523,False
+condition,1,reference,gaussian_process,"(0.6, 0.15)",4.312490063599228,False
+condition,1,reference,gaussian_process,"(0.6, 0.5)",4.2901314867869695,False
+condition,1,reference,gaussian_process,"(2.5, 0.03)",3.415534057606473,False
+condition,1,reference,gaussian_process,"(2.5, 0.15)",3.2550118896703912,False
+condition,1,reference,gaussian_process,"(2.5, 0.5)",3.287341961639124,False
+condition,1,reference,gaussian_process,"(8.0, 0.03)",2.5638852927568965,False
+condition,1,reference,gaussian_process,"(8.0, 0.15)",2.555635845368547,True
+condition,1,reference,gaussian_process,"(8.0, 0.5)",3.0037506590085017,False
+condition,1,conditions_exposure,ridge,0.01,5.426928400083665,False
+condition,1,conditions_exposure,ridge,0.1,5.058953148983006,False
+condition,1,conditions_exposure,ridge,1,4.529087372244677,False
+condition,1,conditions_exposure,ridge,10,3.7533969033506476,False
+condition,1,conditions_exposure,ridge,100,3.7436569600493277,True
+condition,1,conditions_exposure,gaussian_process,"(0.6, 0.03)",6.357269959207301,False
+condition,1,conditions_exposure,gaussian_process,"(0.6, 0.15)",6.438842883175112,False
+condition,1,conditions_exposure,gaussian_process,"(0.6, 0.5)",6.620258190190559,False
+condition,1,conditions_exposure,gaussian_process,"(2.5, 0.03)",3.0323943639285655,False
+condition,1,conditions_exposure,gaussian_process,"(2.5, 0.15)",3.0613193218938473,False
+condition,1,conditions_exposure,gaussian_process,"(2.5, 0.5)",3.22977273143946,False
+condition,1,conditions_exposure,gaussian_process,"(8.0, 0.03)",2.6674619909354957,True
+condition,1,conditions_exposure,gaussian_process,"(8.0, 0.15)",2.7930239690722436,False
+condition,1,conditions_exposure,gaussian_process,"(8.0, 0.5)",3.0084536470712258,False
+condition,2,reference,ridge,0.01,1.7190212621605179,False
+condition,2,reference,ridge,0.1,1.7182819276387955,False
+condition,2,reference,ridge,1,1.7125787643169874,True
+condition,2,reference,ridge,10,1.8382486303824621,False
+condition,2,reference,ridge,100,3.1702009754855065,False
+condition,2,reference,gaussian_process,"(0.6, 0.03)",3.0154155313463384,False
+condition,2,reference,gaussian_process,"(0.6, 0.15)",3.0567094834958586,False
+condition,2,reference,gaussian_process,"(0.6, 0.5)",3.189442341267505,False
+condition,2,reference,gaussian_process,"(2.5, 0.03)",2.345746334027562,False
+condition,2,reference,gaussian_process,"(2.5, 0.15)",2.3195328225705736,False
+condition,2,reference,gaussian_process,"(2.5, 0.5)",2.4175599540548793,False
+condition,2,reference,gaussian_process,"(8.0, 0.03)",1.934856901872397,True
+condition,2,reference,gaussian_process,"(8.0, 0.15)",2.0052835550551524,False
+condition,2,reference,gaussian_process,"(8.0, 0.5)",2.2380799444436117,False
+condition,2,conditions_exposure,ridge,0.01,1.8467804750090813,False
+condition,2,conditions_exposure,ridge,0.1,1.848167589958886,False
+condition,2,conditions_exposure,ridge,1,1.8364098436501233,True
+condition,2,conditions_exposure,ridge,10,2.0763421237766266,False
+condition,2,conditions_exposure,ridge,100,2.92190066835352,False
+condition,2,conditions_exposure,gaussian_process,"(0.6, 0.03)",4.830005110617349,False
+condition,2,conditions_exposure,gaussian_process,"(0.6, 0.15)",4.8806360039613175,False
+condition,2,conditions_exposure,gaussian_process,"(0.6, 0.5)",4.9979153976963495,False
+condition,2,conditions_exposure,gaussian_process,"(2.5, 0.03)",1.9143484167667921,False
+condition,2,conditions_exposure,gaussian_process,"(2.5, 0.15)",1.9877511677914468,False
+condition,2,conditions_exposure,gaussian_process,"(2.5, 0.5)",2.1516359585758025,False
+condition,2,conditions_exposure,gaussian_process,"(8.0, 0.03)",1.4697244237915026,True
+condition,2,conditions_exposure,gaussian_process,"(8.0, 0.15)",1.6915254703586489,False
+condition,2,conditions_exposure,gaussian_process,"(8.0, 0.5)",2.019238100069792,False
+condition,3,reference,ridge,0.01,2.894383168792456,False
+condition,3,reference,ridge,0.1,2.8924718888489602,False
+condition,3,reference,ridge,1,2.8745536825028766,False
+condition,3,reference,ridge,10,2.7841047678442523,True
+condition,3,reference,ridge,100,3.3371296442509304,False
+condition,3,reference,gaussian_process,"(0.6, 0.03)",3.879051963267692,False
+condition,3,reference,gaussian_process,"(0.6, 0.15)",3.841987461272407,False
+condition,3,reference,gaussian_process,"(0.6, 0.5)",3.833946253184876,False
+condition,3,reference,gaussian_process,"(2.5, 0.03)",2.844057628454334,False
+condition,3,reference,gaussian_process,"(2.5, 0.15)",2.7084283667733775,False
+condition,3,reference,gaussian_process,"(2.5, 0.5)",2.752828523274161,False
+condition,3,reference,gaussian_process,"(8.0, 0.03)",2.2234372018148716,False
+condition,3,reference,gaussian_process,"(8.0, 0.15)",2.2008561763468952,True
+condition,3,reference,gaussian_process,"(8.0, 0.5)",2.4584007725330728,False
+condition,3,conditions_exposure,ridge,0.01,4.748218158622842,False
+condition,3,conditions_exposure,ridge,0.1,4.640419222660323,False
+condition,3,conditions_exposure,ridge,1,4.257491550549007,False
+condition,3,conditions_exposure,ridge,10,3.6937636360724895,False
+condition,3,conditions_exposure,ridge,100,3.1565756210612625,True
+condition,3,conditions_exposure,gaussian_process,"(0.6, 0.03)",5.37198642906041,False
+condition,3,conditions_exposure,gaussian_process,"(0.6, 0.15)",5.406156749001267,False
+condition,3,conditions_exposure,gaussian_process,"(0.6, 0.5)",5.487018549976835,False
+condition,3,conditions_exposure,gaussian_process,"(2.5, 0.03)",2.4493779002382605,False
+condition,3,conditions_exposure,gaussian_process,"(2.5, 0.15)",2.478830134934659,False
+condition,3,conditions_exposure,gaussian_process,"(2.5, 0.5)",2.6870665825525486,False
+condition,3,conditions_exposure,gaussian_process,"(8.0, 0.03)",1.9772685335557785,True
+condition,3,conditions_exposure,gaussian_process,"(8.0, 0.15)",2.135923112599526,False
+condition,3,conditions_exposure,gaussian_process,"(8.0, 0.5)",2.435870951416156,False
+condition,4,reference,ridge,0.01,2.050944708902999,True
+condition,4,reference,ridge,0.1,2.0533204479297207,False
+condition,4,reference,ridge,1,2.0785667252148694,False
+condition,4,reference,ridge,10,2.369860067687233,False
+condition,4,reference,ridge,100,3.749010622609267,False
+condition,4,reference,gaussian_process,"(0.6, 0.03)",3.5012129835319192,False
+condition,4,reference,gaussian_process,"(0.6, 0.15)",3.5056101145651777,False
+condition,4,reference,gaussian_process,"(0.6, 0.5)",3.573350875465799,False
+condition,4,reference,gaussian_process,"(2.5, 0.03)",2.5477910916689885,False
+condition,4,reference,gaussian_process,"(2.5, 0.15)",2.604563397707079,False
+condition,4,reference,gaussian_process,"(2.5, 0.5)",2.824953119663793,False
+condition,4,reference,gaussian_process,"(8.0, 0.03)",2.148574050841428,True
+condition,4,reference,gaussian_process,"(8.0, 0.15)",2.471945879526309,False
+condition,4,reference,gaussian_process,"(8.0, 0.5)",2.896340085929742,False
+condition,4,conditions_exposure,ridge,0.01,2.9221911831740335,False
+condition,4,conditions_exposure,ridge,0.1,2.660206741804928,False
+condition,4,conditions_exposure,ridge,1,2.3204151620753026,True
+condition,4,conditions_exposure,ridge,10,2.51043340859956,False
+condition,4,conditions_exposure,ridge,100,3.4341042036247558,False
+condition,4,conditions_exposure,gaussian_process,"(0.6, 0.03)",5.0091186196427735,False
+condition,4,conditions_exposure,gaussian_process,"(0.6, 0.15)",5.061009388653074,False
+condition,4,conditions_exposure,gaussian_process,"(0.6, 0.5)",5.179506670934425,False
+condition,4,conditions_exposure,gaussian_process,"(2.5, 0.03)",2.8846376372592766,False
+condition,4,conditions_exposure,gaussian_process,"(2.5, 0.15)",2.9508359098768806,False
+condition,4,conditions_exposure,gaussian_process,"(2.5, 0.5)",3.1285077501308667,False
+condition,4,conditions_exposure,gaussian_process,"(8.0, 0.03)",2.0582460533284492,True
+condition,4,conditions_exposure,gaussian_process,"(8.0, 0.15)",2.3953957018831487,False
+condition,4,conditions_exposure,gaussian_process,"(8.0, 0.5)",2.7512854828378623,False

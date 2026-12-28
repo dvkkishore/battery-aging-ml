@@ -1,0 +1,72 @@
+C05 end-to-end execution
+Local Debian 12 x86-64 QEMU guest, offline application dependencies
+Command: sh 'C05 Validation/run.sh'
+
+Cross-platform source hashes and categorical manifests match. Maximum numeric differences by CSV:
+a_folds.csv: 9.94759830064e-14
+c_inputs_sensitivity.csv: 2.76001443922e-13
+b_klick_eligibility.csv: 0
+b_by_protocol.csv: 0
+c_feature_ablations.csv: 4.58300064565e-13
+c_ablation_predictions.csv: 1.81898940355e-12
+d_heldout_forecasts.csv: 4.83169060317e-13
+d_risk_savings.csv: 2.77555756156e-16
+a_learning_curves.csv: 2.84217094304e-14
+c_illustrative_tolerances.csv: 0
+b_predictions.csv: 0
+d_shadow_actions.csv: 4.83169060317e-13
+a_predictions.csv: 1.13686837722e-13
+c_labels_sensitivity.csv: 3.97903932026e-13
+a_manifest.csv: 0
+b_split_manifest.csv: 0
+
+Guest command output
+Linux kit-c05 6.1.0-58-cloud-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.194-1 (2026-12-07) x86_64 GNU/Linux
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+Python 3.11.2
+Looking in links: /work/wheels
+Processing ./wheels/numpy-2.3.5-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from -r C05 Validation/requirements.txt (line 1))
+Processing ./wheels/pandas-3.0.1-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (from -r C05 Validation/requirements.txt (line 2))
+Processing ./wheels/scipy-1.16.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r C05 Validation/requirements.txt (line 3))
+Processing ./wheels/scikit_learn-1.7.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r C05 Validation/requirements.txt (line 4))
+Processing ./wheels/matplotlib-3.10.8-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from -r C05 Validation/requirements.txt (line 5))
+Processing ./wheels/threadpoolctl-3.8.0-py3-none-any.whl (from -r C05 Validation/requirements.txt (line 6))
+Processing ./wheels/python_dateutil-4.0.0-py3-none-any.whl (from pandas==3.0.1->-r C05 Validation/requirements.txt (line 2))
+Processing ./wheels/joblib-1.6.0-py3-none-any.whl (from scikit-learn==1.7.2->-r C05 Validation/requirements.txt (line 4))
+Processing ./wheels/contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from matplotlib==3.10.8->-r C05 Validation/requirements.txt (line 5))
+Processing ./wheels/cycler-0.12.1-py3-none-any.whl (from matplotlib==3.10.8->-r C05 Validation/requirements.txt (line 5))
+Processing ./wheels/fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from matplotlib==3.10.8->-r C05 Validation/requirements.txt (line 5))
+Processing ./wheels/kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (from matplotlib==3.10.8->-r C05 Validation/requirements.txt (line 5))
+Processing ./wheels/packaging-26.4-py3-none-any.whl (from matplotlib==3.10.8->-r C05 Validation/requirements.txt (line 5))
+Processing ./wheels/pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from matplotlib==3.10.8->-r C05 Validation/requirements.txt (line 5))
+Processing ./wheels/pyparsing-3.3.4-py3-none-any.whl (from matplotlib==3.10.8->-r C05 Validation/requirements.txt (line 5))
+Processing ./wheels/cloudpickle-3.1.3-py3-none-any.whl (from joblib>=1.2.0->scikit-learn==1.7.2->-r C05 Validation/requirements.txt (line 4))
+Processing ./wheels/tzdata-2026.6-py2.py3-none-any.whl (from python-dateutil>=2.8.2->pandas==3.0.1->-r C05 Validation/requirements.txt (line 2))
+Installing collected packages: tzdata, threadpoolctl, pyparsing, pillow, packaging, numpy, kiwisolver, fonttools, cycler, cloudpickle, scipy, python-dateutil, joblib, contourpy, scikit-learn, pandas, matplotlib
+
+Successfully installed cloudpickle-3.1.3 contourpy-1.3.3 cycler-0.12.1 fonttools-4.69.1 joblib-1.6.0 kiwisolver-1.5.1 matplotlib-3.10.8 numpy-2.3.5 packaging-26.4 pandas-3.0.1 pillow-13.0.0 pyparsing-3.3.4 python-dateutil-4.0.0 scikit-learn-1.7.2 scipy-1.16.3 threadpoolctl-3.8.0 tzdata-2026.6
+C05A matched development caps complete
+C05B protocol-specific Klick evidence complete
+C05C perturbations, ablations and C03 reconciliation complete
+C05D shadow rules and figures complete at /work/C05 Validation/results
+test_klick_provenance_and_protocol_holdouts (test_validation.C05Tests.test_klick_provenance_and_protocol_holdouts) ... ok
+test_learning_budget_reservations_and_nested_groups (test_validation.C05Tests.test_learning_budget_reservations_and_nested_groups) ... ok
+test_learning_common_outcomes_and_calibration_floor (test_validation.C05Tests.test_learning_common_outcomes_and_calibration_floor) ... ok
+test_perturbations_keep_labels_isolated_and_respect_cancellation (test_validation.C05Tests.test_perturbations_keep_labels_isolated_and_respect_cancellation) ... ok
+test_pinned_inputs_read_in_place (test_validation.C05Tests.test_pinned_inputs_read_in_place) ... ok
+test_risk_denominators_and_counterfactual (test_validation.C05Tests.test_risk_denominators_and_counterfactual) ... ok
+test_shadow_rules_do_not_use_outcome_labels (test_validation.C05Tests.test_shadow_rules_do_not_use_outcome_labels) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 4.716s
+
+OK
+workflow_exit=0

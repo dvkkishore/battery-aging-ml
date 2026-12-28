@@ -1,0 +1,4 @@
+contract,source_matched,target_matched,target_groups,passes_inventory_floor,comparison
+early_21,6,0,0,False,defer
+early_42,6,0,0,False,defer
+late_42,0,6,2,False,defer

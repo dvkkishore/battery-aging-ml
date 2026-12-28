@@ -1,0 +1,98 @@
+Linux 6.1.0-59-cloud-amd64 x86_64
+12.15
+Python 3.11.2
+Command: sh 'C06C External Validation/run.sh' --from-raw
+Approved dataset files, receipts, and pinned dependencies staged
+[
+  {
+    "dataset": "bahrke_calendar",
+    "acquired_specimens": 24,
+    "scored": 23,
+    "conditions": 8,
+    "status": {
+      "scored": 23,
+      "missing_origin": 1
+    }
+  },
+  {
+    "dataset": "isu_short",
+    "acquired_specimens": 179,
+    "scored": 179,
+    "conditions": 45,
+    "status": {
+      "scored": 179
+    }
+  },
+  {
+    "dataset": "isu_weekly",
+    "acquired_specimens": 72,
+    "scored": 71,
+    "conditions": 18,
+    "status": {
+      "scored": 71,
+      "missing_followup": 1
+    }
+  },
+  {
+    "dataset": "stroebl_calendar",
+    "acquired_specimens": 66,
+    "scored": 53,
+    "conditions": 18,
+    "status": {
+      "scored": 53,
+      "missing_origin": 13
+    }
+  },
+  {
+    "dataset": "stroebl_cycle",
+    "acquired_specimens": 3,
+    "scored": 0,
+    "conditions": 0,
+    "status": {
+      "cycling_archive_audit_only": 3
+    }
+  }
+]
+C06C completed forecasting: bahrke_calendar
+C06C completed forecasting: isu_short
+C06C completed forecasting: isu_weekly
+C06C completed forecasting: kit
+C06C completed forecasting: stroebl_calendar
+Forecasting and predictions: 116.7 s
+Forecast scoring and shadow analysis: 243.6 s cumulative
+C06C completed in 247.39 s
+test_all_roles_independent_and_caps_matched (test_validation.C06C.test_all_roles_independent_and_caps_matched) ... ok
+test_f3_identical_reserves_f4_independent_cells (test_validation.C06C.test_f3_identical_reserves_f4_independent_cells) ... ok
+test_kit_matches_previous_manifest (test_validation.C06C.test_kit_matches_previous_manifest) ... ok
+test_matched_forecasts_and_no_unsafe_clearance (test_validation.C06C.test_matched_forecasts_and_no_unsafe_clearance) ... ok
+test_native_reference_and_input_lineage (test_validation.C06C.test_native_reference_and_input_lineage) ... ok
+test_receipts_and_native_counts (test_validation.C06C.test_receipts_and_native_counts) ... ok
+test_selection_reproduced_with_proper_fit_only (test_validation.C06C.test_selection_reproduced_with_proper_fit_only) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.795s
+
+OK
+Exit status: 0
+
+Six publication figures reproduced in Debian. The displayed copies are the Debian exports.
+Host and Linux values matched within numerical tolerances for the following receipts. Timing omitted.
+prepared/audit_counts.json
+prepared/source_receipts.json
+prepared/external_eligibility.csv (344 rows)
+prepared/stroebl_references.csv (204 rows)
+prepared/bahrke_references.csv (72 rows)
+prepared/isu_references.csv (5455 rows)
+results/split_manifest.csv (32216 rows)
+results/budget_support.csv (820 rows)
+results/selection.csv (4830 rows)
+results/comparison.csv (1992 rows)
+results/fold_metrics.csv (29240 rows)
+results/paired_deltas.csv (788 rows)
+results/shadow_risk.csv.gz (247712 rows)
+results/predictions.csv.gz (717056 rows)
+results/f3_results.csv (936 rows)
+results/f3_manifest.csv (1800 rows)
+results/f4_results.csv (72 rows)
+results/f4_manifest.csv (72 rows)
+results/design_support.csv (6 rows)

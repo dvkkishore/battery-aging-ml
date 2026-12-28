@@ -1,0 +1,18 @@
+{
+  "Branch 1 PoC/prepared/eligibility.csv": "a2c5bffd400a4f1a488dfbc3bfe185aecb8ae775be3a5014216f58ae3da312e0",
+  "Branch 1 PoC/prepared/preparation.json": "6cc3889319f116bfbaa39f8c7e76591ce4842be8e1bf9742b1003fe4e85a1346",
+  "C05 Validation/common.py": "f740b6fd94b34575f6e32dbfd1db7479730b9b91a9837e0c1280ab28b6f5000b",
+  "C05 Validation/learning.py": "ae4f16920578ca20fef9a2167cc2bb3cbdc47e2f8e70d3c67a6755fc5797e95e",
+  "C05 Validation/measurements.py": "c9266316ffbc9616129f61c56bd0b328b6ea640d02162aff178f2ca7bd9e15d5",
+  "C05 Validation/decisions.py": "75121ca9d3530a08510830491f71e0325c6a8283453c64bb2da62541559c66c3",
+  "C05 Validation/results/a_manifest.csv": "d488121c63c2b70a0bf7d6f16b75a01ad2490915677cca561a07fc0217daee54",
+  "C05 Validation/results/a_predictions.csv": "5963a751ce72acf2292c82ea96bbedcf9f2e46f474318e2f3ca454bebef9f0e9",
+  "C05 Validation/results/a_learning_curves.csv": "302075e9c6d30953620b78e09dfc8570e5685650ce9a60ed13ee9ff70d03a14d",
+  "C05 Validation/results/c_inputs_sensitivity.csv": "2c3b34a91afc48ca65b743d19508558573a3db4de25cf6058d776b614a473d9e",
+  "C05 Validation/results/c_labels_sensitivity.csv": "98949f8f37ceb0a1e2b6fa7695e93b3e87508938088c8e86898bc040fbdbd6cc",
+  "C05 Validation/results/c_feature_ablations.csv": "8f18be634132ba9094cf9dd55638d45363f226c1942863b44be0c58931a9ac22",
+  "C05 Validation/results/d_heldout_forecasts.csv": "5e88656542b42bfc70a6fb36e8b27d940d914e5e99abe2a07cdf25bc62eb0739",
+  "C05 Validation/results/d_risk_savings.csv": "2be2da13cab527fb22178610a501aaa9c5fb13376e867492e3eba3f772532b32",
+  "C05E Knowledge Reuse/results/nonlinear_learning.csv": "60300f4005bed603087bb2428fa53bd305d36520164be5e356f96ff72662feb4",
+  "C05E Knowledge Reuse/results/cross_chemistry_gates.csv": "174dda98bbb700fea5a6cbab52ab31258f52c08dbae46111b65360675598a08b"
+}

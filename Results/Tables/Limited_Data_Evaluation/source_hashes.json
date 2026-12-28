@@ -1,0 +1,10 @@
+{
+  "Branch 1 PoC/prepared/preparation.json": "6cc3889319f116bfbaa39f8c7e76591ce4842be8e1bf9742b1003fe4e85a1346",
+  "Branch 1 PoC/prepared/eligibility.csv": "a2c5bffd400a4f1a488dfbc3bfe185aecb8ae775be3a5014216f58ae3da312e0",
+  "Branch 1 PoC/results/split_manifest.csv": "9694068734b40e3ec9c6aebdab7d453033415234e8d47e549233d2ed0d706363",
+  "Branch 1 PoC/results/tuning.csv": "84a68b3f7c470ce9e6c5789fee2945494b53c7c3bf8613cb383d1e4d84db0458",
+  "Branch 1 PoC/results/predictions.csv": "ff3b3e09133c29e4955e69bf9e7b7bbbee133fa3013d1cb86cc42ac71dc48f62",
+  "Dataset Audit/klick-reference.csv": "5ee56fd6756fc8811fcfc9e4822f6d626e275fd4a491346ad5bdde49bb030554",
+  "Dataset Audit/klick-rt-reference.csv": "828dac2f5d80e6c95aed9593ad6f83e1a3a5c2efcb070697ab26986df33a2efb",
+  "Branch 2 PoC/results/f4_klick_feasibility.csv": "a668d3c9529e3a81e24da7fbc9fbe4687326ae7fdc995fef2ad7f05463db5e4c"
+}

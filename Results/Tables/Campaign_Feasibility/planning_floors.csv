@@ -1,0 +1,7 @@
+scope,scheduled_slots,breakdown
+Forecasting point pilot,15,"6 proper fit, 8 separate assessment and 1 repeat visit"
+Forecasting finite-band floor,26,"6 proper fit, 9 usable distinct calibration groups, 8 assessment, 2 new-cell repeats and 1 repeat visit"
+F3 warm-up pilot,16,"10 warm-up runs including 2 replicates, 4 specimens in 2 reserved groups, 2 repeat visits"
+F3 matched comparison,30,"12 fit including 2 replicates, 4 calibration, 12 reserves and 2 repeat visits"
+F4 single balanced contrast pilot,6,"2 pilots, 1 optional repeat, 2 reserve cells and 1 repeat visit"
+F4 disjoint-variance matched panel,40,"18 donors, 8 pilots, 4 optional repeats, 8 reserves and 2 repeat visits"

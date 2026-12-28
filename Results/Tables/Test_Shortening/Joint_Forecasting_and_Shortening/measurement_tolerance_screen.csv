@@ -1,0 +1,511 @@
+kind,model,scenario,unit,tolerance_pp,largest_passing_tested_level,first_nonpassing_tested_level
+inputs,gaussian_process/full/12,capacity_common_gain,% reading,0.25,,0.25
+inputs,gaussian_process/full/12,capacity_common_gain,% reading,0.5,,0.25
+inputs,gaussian_process/full/12,capacity_linear_drift,% per 28 d,0.25,0.5,1.0
+inputs,gaussian_process/full/12,capacity_linear_drift,% per 28 d,0.5,1.0,2.0
+inputs,gaussian_process/full/12,capacity_noise,% reading SD,0.25,,0.05
+inputs,gaussian_process/full/12,capacity_noise,% reading SD,0.5,0.05,0.1
+inputs,gaussian_process/full/12,capacity_quantization,mAh full step,0.25,1.0,5.0
+inputs,gaussian_process/full/12,capacity_quantization,mAh full step,0.5,5.0,10.0
+inputs,gaussian_process/full/12,cold_thermal_outage,mask cold settings,0.25,,1.0
+inputs,gaussian_process/full/12,cold_thermal_outage,mask cold settings,0.5,,1.0
+inputs,gaussian_process/full/12,latest_reference_missing,fraction masked,0.25,,0.1
+inputs,gaussian_process/full/12,latest_reference_missing,fraction masked,0.5,,0.1
+inputs,gaussian_process/full/12,optional_missing,fraction masked,0.25,0.1,0.25
+inputs,gaussian_process/full/12,optional_missing,fraction masked,0.5,0.1,0.25
+inputs,gaussian_process/full/12,origin_capacity_bias,% reading,0.25,0.1,0.25
+inputs,gaussian_process/full/12,origin_capacity_bias,% reading,0.5,0.25,0.5
+inputs,gaussian_process/full/12,thermal_bias,°C,0.25,,0.25
+inputs,gaussian_process/full/12,thermal_bias,°C,0.5,0.25,0.5
+inputs,gaussian_process/full/12,thermal_noise,°C SD,0.25,,0.25
+inputs,gaussian_process/full/12,thermal_noise,°C SD,0.5,0.25,0.5
+inputs,gaussian_process/full/12,thermal_quantization,°C full step,0.25,0.25,1.0
+inputs,gaussian_process/full/12,thermal_quantization,°C full step,0.5,1.0,2.0
+inputs,gaussian_process/full/12,throughput_gain,% reading,0.25,20.0,40.0
+inputs,gaussian_process/full/12,throughput_gain,% reading,0.5,40.0,
+inputs,gaussian_process/full/12,time_quantization,h full step,0.25,,1.0
+inputs,gaussian_process/full/12,time_quantization,h full step,0.5,,1.0
+inputs,gaussian_process/full/20,capacity_common_gain,% reading,0.25,,0.25
+inputs,gaussian_process/full/20,capacity_common_gain,% reading,0.5,,0.25
+inputs,gaussian_process/full/20,capacity_linear_drift,% per 28 d,0.25,0.5,1.0
+inputs,gaussian_process/full/20,capacity_linear_drift,% per 28 d,0.5,1.0,2.0
+inputs,gaussian_process/full/20,capacity_noise,% reading SD,0.25,,0.05
+inputs,gaussian_process/full/20,capacity_noise,% reading SD,0.5,0.05,0.1
+inputs,gaussian_process/full/20,capacity_quantization,mAh full step,0.25,1.0,5.0
+inputs,gaussian_process/full/20,capacity_quantization,mAh full step,0.5,5.0,10.0
+inputs,gaussian_process/full/20,cold_thermal_outage,mask cold settings,0.25,,1.0
+inputs,gaussian_process/full/20,cold_thermal_outage,mask cold settings,0.5,,1.0
+inputs,gaussian_process/full/20,latest_reference_missing,fraction masked,0.25,,0.1
+inputs,gaussian_process/full/20,latest_reference_missing,fraction masked,0.5,,0.1
+inputs,gaussian_process/full/20,optional_missing,fraction masked,0.25,0.1,0.25
+inputs,gaussian_process/full/20,optional_missing,fraction masked,0.5,0.1,0.25
+inputs,gaussian_process/full/20,origin_capacity_bias,% reading,0.25,0.1,0.25
+inputs,gaussian_process/full/20,origin_capacity_bias,% reading,0.5,0.25,0.5
+inputs,gaussian_process/full/20,thermal_bias,°C,0.25,,0.25
+inputs,gaussian_process/full/20,thermal_bias,°C,0.5,,0.25
+inputs,gaussian_process/full/20,thermal_noise,°C SD,0.25,,0.25
+inputs,gaussian_process/full/20,thermal_noise,°C SD,0.5,,0.25
+inputs,gaussian_process/full/20,thermal_quantization,°C full step,0.25,0.25,1.0
+inputs,gaussian_process/full/20,thermal_quantization,°C full step,0.5,0.25,1.0
+inputs,gaussian_process/full/20,throughput_gain,% reading,0.25,20.0,40.0
+inputs,gaussian_process/full/20,throughput_gain,% reading,0.5,40.0,
+inputs,gaussian_process/full/20,time_quantization,h full step,0.25,,1.0
+inputs,gaussian_process/full/20,time_quantization,h full step,0.5,,1.0
+inputs,gaussian_process/full/30,capacity_common_gain,% reading,0.25,,0.25
+inputs,gaussian_process/full/30,capacity_common_gain,% reading,0.5,,0.25
+inputs,gaussian_process/full/30,capacity_linear_drift,% per 28 d,0.25,0.5,1.0
+inputs,gaussian_process/full/30,capacity_linear_drift,% per 28 d,0.5,1.0,2.0
+inputs,gaussian_process/full/30,capacity_noise,% reading SD,0.25,,0.05
+inputs,gaussian_process/full/30,capacity_noise,% reading SD,0.5,0.05,0.1
+inputs,gaussian_process/full/30,capacity_quantization,mAh full step,0.25,1.0,5.0
+inputs,gaussian_process/full/30,capacity_quantization,mAh full step,0.5,5.0,10.0
+inputs,gaussian_process/full/30,cold_thermal_outage,mask cold settings,0.25,,1.0
+inputs,gaussian_process/full/30,cold_thermal_outage,mask cold settings,0.5,,1.0
+inputs,gaussian_process/full/30,latest_reference_missing,fraction masked,0.25,,0.1
+inputs,gaussian_process/full/30,latest_reference_missing,fraction masked,0.5,,0.1
+inputs,gaussian_process/full/30,optional_missing,fraction masked,0.25,0.1,0.25
+inputs,gaussian_process/full/30,optional_missing,fraction masked,0.5,0.1,0.25
+inputs,gaussian_process/full/30,origin_capacity_bias,% reading,0.25,0.1,0.25
+inputs,gaussian_process/full/30,origin_capacity_bias,% reading,0.5,0.25,0.5
+inputs,gaussian_process/full/30,thermal_bias,°C,0.25,,0.25
+inputs,gaussian_process/full/30,thermal_bias,°C,0.5,,0.25
+inputs,gaussian_process/full/30,thermal_noise,°C SD,0.25,,0.25
+inputs,gaussian_process/full/30,thermal_noise,°C SD,0.5,,0.25
+inputs,gaussian_process/full/30,thermal_quantization,°C full step,0.25,0.25,1.0
+inputs,gaussian_process/full/30,thermal_quantization,°C full step,0.5,0.25,1.0
+inputs,gaussian_process/full/30,throughput_gain,% reading,0.25,40.0,
+inputs,gaussian_process/full/30,throughput_gain,% reading,0.5,40.0,
+inputs,gaussian_process/full/30,time_quantization,h full step,0.25,,1.0
+inputs,gaussian_process/full/30,time_quantization,h full step,0.5,,1.0
+inputs,gaussian_process/full/40,capacity_common_gain,% reading,0.25,,0.25
+inputs,gaussian_process/full/40,capacity_common_gain,% reading,0.5,,0.25
+inputs,gaussian_process/full/40,capacity_linear_drift,% per 28 d,0.25,0.5,1.0
+inputs,gaussian_process/full/40,capacity_linear_drift,% per 28 d,0.5,1.0,2.0
+inputs,gaussian_process/full/40,capacity_noise,% reading SD,0.25,,0.05
+inputs,gaussian_process/full/40,capacity_noise,% reading SD,0.5,0.05,0.1
+inputs,gaussian_process/full/40,capacity_quantization,mAh full step,0.25,1.0,5.0
+inputs,gaussian_process/full/40,capacity_quantization,mAh full step,0.5,5.0,10.0
+inputs,gaussian_process/full/40,cold_thermal_outage,mask cold settings,0.25,,1.0
+inputs,gaussian_process/full/40,cold_thermal_outage,mask cold settings,0.5,,1.0
+inputs,gaussian_process/full/40,latest_reference_missing,fraction masked,0.25,,0.1
+inputs,gaussian_process/full/40,latest_reference_missing,fraction masked,0.5,,0.1
+inputs,gaussian_process/full/40,optional_missing,fraction masked,0.25,0.1,0.25
+inputs,gaussian_process/full/40,optional_missing,fraction masked,0.5,0.1,0.25
+inputs,gaussian_process/full/40,origin_capacity_bias,% reading,0.25,0.1,0.25
+inputs,gaussian_process/full/40,origin_capacity_bias,% reading,0.5,0.25,0.5
+inputs,gaussian_process/full/40,thermal_bias,°C,0.25,,0.25
+inputs,gaussian_process/full/40,thermal_bias,°C,0.5,,0.25
+inputs,gaussian_process/full/40,thermal_noise,°C SD,0.25,,0.25
+inputs,gaussian_process/full/40,thermal_noise,°C SD,0.5,,0.25
+inputs,gaussian_process/full/40,thermal_quantization,°C full step,0.25,0.25,1.0
+inputs,gaussian_process/full/40,thermal_quantization,°C full step,0.5,0.25,1.0
+inputs,gaussian_process/full/40,throughput_gain,% reading,0.25,40.0,
+inputs,gaussian_process/full/40,throughput_gain,% reading,0.5,40.0,
+inputs,gaussian_process/full/40,time_quantization,h full step,0.25,,1.0
+inputs,gaussian_process/full/40,time_quantization,h full step,0.5,,1.0
+inputs,gaussian_process/full/50,capacity_common_gain,% reading,0.25,,0.25
+inputs,gaussian_process/full/50,capacity_common_gain,% reading,0.5,,0.25
+inputs,gaussian_process/full/50,capacity_linear_drift,% per 28 d,0.25,0.5,1.0
+inputs,gaussian_process/full/50,capacity_linear_drift,% per 28 d,0.5,1.0,2.0
+inputs,gaussian_process/full/50,capacity_noise,% reading SD,0.25,,0.05
+inputs,gaussian_process/full/50,capacity_noise,% reading SD,0.5,0.05,0.1
+inputs,gaussian_process/full/50,capacity_quantization,mAh full step,0.25,1.0,5.0
+inputs,gaussian_process/full/50,capacity_quantization,mAh full step,0.5,5.0,10.0
+inputs,gaussian_process/full/50,cold_thermal_outage,mask cold settings,0.25,,1.0
+inputs,gaussian_process/full/50,cold_thermal_outage,mask cold settings,0.5,,1.0
+inputs,gaussian_process/full/50,latest_reference_missing,fraction masked,0.25,,0.1
+inputs,gaussian_process/full/50,latest_reference_missing,fraction masked,0.5,,0.1
+inputs,gaussian_process/full/50,optional_missing,fraction masked,0.25,0.1,0.25
+inputs,gaussian_process/full/50,optional_missing,fraction masked,0.5,0.1,0.25
+inputs,gaussian_process/full/50,origin_capacity_bias,% reading,0.25,0.1,0.25
+inputs,gaussian_process/full/50,origin_capacity_bias,% reading,0.5,0.25,0.5
+inputs,gaussian_process/full/50,thermal_bias,°C,0.25,,0.25
+inputs,gaussian_process/full/50,thermal_bias,°C,0.5,,0.25
+inputs,gaussian_process/full/50,thermal_noise,°C SD,0.25,,0.25
+inputs,gaussian_process/full/50,thermal_noise,°C SD,0.5,,0.25
+inputs,gaussian_process/full/50,thermal_quantization,°C full step,0.25,0.25,1.0
+inputs,gaussian_process/full/50,thermal_quantization,°C full step,0.5,0.25,1.0
+inputs,gaussian_process/full/50,throughput_gain,% reading,0.25,20.0,40.0
+inputs,gaussian_process/full/50,throughput_gain,% reading,0.5,40.0,
+inputs,gaussian_process/full/50,time_quantization,h full step,0.25,,1.0
+inputs,gaussian_process/full/50,time_quantization,h full step,0.5,,1.0
+inputs,linear_regression/references/12,capacity_common_gain,% reading,0.25,,0.25
+inputs,linear_regression/references/12,capacity_common_gain,% reading,0.5,,0.25
+inputs,linear_regression/references/12,capacity_linear_drift,% per 28 d,0.25,,0.5
+inputs,linear_regression/references/12,capacity_linear_drift,% per 28 d,0.5,,0.5
+inputs,linear_regression/references/12,capacity_noise,% reading SD,0.25,,0.05
+inputs,linear_regression/references/12,capacity_noise,% reading SD,0.5,,0.05
+inputs,linear_regression/references/12,capacity_quantization,mAh full step,0.25,,1.0
+inputs,linear_regression/references/12,capacity_quantization,mAh full step,0.5,1.0,5.0
+inputs,linear_regression/references/12,cold_thermal_outage,mask cold settings,0.25,1.0,
+inputs,linear_regression/references/12,cold_thermal_outage,mask cold settings,0.5,1.0,
+inputs,linear_regression/references/12,latest_reference_missing,fraction masked,0.25,,0.1
+inputs,linear_regression/references/12,latest_reference_missing,fraction masked,0.5,,0.1
+inputs,linear_regression/references/12,optional_missing,fraction masked,0.25,1.0,
+inputs,linear_regression/references/12,optional_missing,fraction masked,0.5,1.0,
+inputs,linear_regression/references/12,origin_capacity_bias,% reading,0.25,,0.1
+inputs,linear_regression/references/12,origin_capacity_bias,% reading,0.5,,0.1
+inputs,linear_regression/references/12,thermal_bias,°C,0.25,4.0,
+inputs,linear_regression/references/12,thermal_bias,°C,0.5,4.0,
+inputs,linear_regression/references/12,thermal_noise,°C SD,0.25,4.0,
+inputs,linear_regression/references/12,thermal_noise,°C SD,0.5,4.0,
+inputs,linear_regression/references/12,thermal_quantization,°C full step,0.25,4.0,
+inputs,linear_regression/references/12,thermal_quantization,°C full step,0.5,4.0,
+inputs,linear_regression/references/12,throughput_gain,% reading,0.25,40.0,
+inputs,linear_regression/references/12,throughput_gain,% reading,0.5,40.0,
+inputs,linear_regression/references/12,time_quantization,h full step,0.25,,1.0
+inputs,linear_regression/references/12,time_quantization,h full step,0.5,,1.0
+inputs,linear_regression/references/20,capacity_common_gain,% reading,0.25,,0.25
+inputs,linear_regression/references/20,capacity_common_gain,% reading,0.5,,0.25
+inputs,linear_regression/references/20,capacity_linear_drift,% per 28 d,0.25,,0.5
+inputs,linear_regression/references/20,capacity_linear_drift,% per 28 d,0.5,,0.5
+inputs,linear_regression/references/20,capacity_noise,% reading SD,0.25,,0.05
+inputs,linear_regression/references/20,capacity_noise,% reading SD,0.5,,0.05
+inputs,linear_regression/references/20,capacity_quantization,mAh full step,0.25,1.0,5.0
+inputs,linear_regression/references/20,capacity_quantization,mAh full step,0.5,1.0,5.0
+inputs,linear_regression/references/20,cold_thermal_outage,mask cold settings,0.25,1.0,
+inputs,linear_regression/references/20,cold_thermal_outage,mask cold settings,0.5,1.0,
+inputs,linear_regression/references/20,latest_reference_missing,fraction masked,0.25,,0.1
+inputs,linear_regression/references/20,latest_reference_missing,fraction masked,0.5,,0.1
+inputs,linear_regression/references/20,optional_missing,fraction masked,0.25,1.0,
+inputs,linear_regression/references/20,optional_missing,fraction masked,0.5,1.0,
+inputs,linear_regression/references/20,origin_capacity_bias,% reading,0.25,,0.1
+inputs,linear_regression/references/20,origin_capacity_bias,% reading,0.5,,0.1
+inputs,linear_regression/references/20,thermal_bias,°C,0.25,4.0,
+inputs,linear_regression/references/20,thermal_bias,°C,0.5,4.0,
+inputs,linear_regression/references/20,thermal_noise,°C SD,0.25,4.0,
+inputs,linear_regression/references/20,thermal_noise,°C SD,0.5,4.0,
+inputs,linear_regression/references/20,thermal_quantization,°C full step,0.25,4.0,
+inputs,linear_regression/references/20,thermal_quantization,°C full step,0.5,4.0,
+inputs,linear_regression/references/20,throughput_gain,% reading,0.25,40.0,
+inputs,linear_regression/references/20,throughput_gain,% reading,0.5,40.0,
+inputs,linear_regression/references/20,time_quantization,h full step,0.25,,1.0
+inputs,linear_regression/references/20,time_quantization,h full step,0.5,,1.0
+inputs,linear_regression/references/30,capacity_common_gain,% reading,0.25,,0.25
+inputs,linear_regression/references/30,capacity_common_gain,% reading,0.5,,0.25
+inputs,linear_regression/references/30,capacity_linear_drift,% per 28 d,0.25,,0.5
+inputs,linear_regression/references/30,capacity_linear_drift,% per 28 d,0.5,,0.5
+inputs,linear_regression/references/30,capacity_noise,% reading SD,0.25,,0.05
+inputs,linear_regression/references/30,capacity_noise,% reading SD,0.5,,0.05
+inputs,linear_regression/references/30,capacity_quantization,mAh full step,0.25,1.0,5.0
+inputs,linear_regression/references/30,capacity_quantization,mAh full step,0.5,1.0,5.0
+inputs,linear_regression/references/30,cold_thermal_outage,mask cold settings,0.25,1.0,
+inputs,linear_regression/references/30,cold_thermal_outage,mask cold settings,0.5,1.0,
+inputs,linear_regression/references/30,latest_reference_missing,fraction masked,0.25,,0.1
+inputs,linear_regression/references/30,latest_reference_missing,fraction masked,0.5,,0.1
+inputs,linear_regression/references/30,optional_missing,fraction masked,0.25,1.0,
+inputs,linear_regression/references/30,optional_missing,fraction masked,0.5,1.0,
+inputs,linear_regression/references/30,origin_capacity_bias,% reading,0.25,,0.1
+inputs,linear_regression/references/30,origin_capacity_bias,% reading,0.5,0.1,0.25
+inputs,linear_regression/references/30,thermal_bias,°C,0.25,4.0,
+inputs,linear_regression/references/30,thermal_bias,°C,0.5,4.0,
+inputs,linear_regression/references/30,thermal_noise,°C SD,0.25,4.0,
+inputs,linear_regression/references/30,thermal_noise,°C SD,0.5,4.0,
+inputs,linear_regression/references/30,thermal_quantization,°C full step,0.25,4.0,
+inputs,linear_regression/references/30,thermal_quantization,°C full step,0.5,4.0,
+inputs,linear_regression/references/30,throughput_gain,% reading,0.25,40.0,
+inputs,linear_regression/references/30,throughput_gain,% reading,0.5,40.0,
+inputs,linear_regression/references/30,time_quantization,h full step,0.25,,1.0
+inputs,linear_regression/references/30,time_quantization,h full step,0.5,,1.0
+inputs,linear_regression/references/40,capacity_common_gain,% reading,0.25,,0.25
+inputs,linear_regression/references/40,capacity_common_gain,% reading,0.5,,0.25
+inputs,linear_regression/references/40,capacity_linear_drift,% per 28 d,0.25,,0.5
+inputs,linear_regression/references/40,capacity_linear_drift,% per 28 d,0.5,,0.5
+inputs,linear_regression/references/40,capacity_noise,% reading SD,0.25,,0.05
+inputs,linear_regression/references/40,capacity_noise,% reading SD,0.5,,0.05
+inputs,linear_regression/references/40,capacity_quantization,mAh full step,0.25,1.0,5.0
+inputs,linear_regression/references/40,capacity_quantization,mAh full step,0.5,5.0,10.0
+inputs,linear_regression/references/40,cold_thermal_outage,mask cold settings,0.25,1.0,
+inputs,linear_regression/references/40,cold_thermal_outage,mask cold settings,0.5,1.0,
+inputs,linear_regression/references/40,latest_reference_missing,fraction masked,0.25,,0.1
+inputs,linear_regression/references/40,latest_reference_missing,fraction masked,0.5,,0.1
+inputs,linear_regression/references/40,optional_missing,fraction masked,0.25,1.0,
+inputs,linear_regression/references/40,optional_missing,fraction masked,0.5,1.0,
+inputs,linear_regression/references/40,origin_capacity_bias,% reading,0.25,,0.1
+inputs,linear_regression/references/40,origin_capacity_bias,% reading,0.5,0.1,0.25
+inputs,linear_regression/references/40,thermal_bias,°C,0.25,4.0,
+inputs,linear_regression/references/40,thermal_bias,°C,0.5,4.0,
+inputs,linear_regression/references/40,thermal_noise,°C SD,0.25,4.0,
+inputs,linear_regression/references/40,thermal_noise,°C SD,0.5,4.0,
+inputs,linear_regression/references/40,thermal_quantization,°C full step,0.25,4.0,
+inputs,linear_regression/references/40,thermal_quantization,°C full step,0.5,4.0,
+inputs,linear_regression/references/40,throughput_gain,% reading,0.25,40.0,
+inputs,linear_regression/references/40,throughput_gain,% reading,0.5,40.0,
+inputs,linear_regression/references/40,time_quantization,h full step,0.25,,1.0
+inputs,linear_regression/references/40,time_quantization,h full step,0.5,1.0,6.0
+inputs,linear_regression/references/50,capacity_common_gain,% reading,0.25,,0.25
+inputs,linear_regression/references/50,capacity_common_gain,% reading,0.5,,0.25
+inputs,linear_regression/references/50,capacity_linear_drift,% per 28 d,0.25,,0.5
+inputs,linear_regression/references/50,capacity_linear_drift,% per 28 d,0.5,0.5,1.0
+inputs,linear_regression/references/50,capacity_noise,% reading SD,0.25,,0.05
+inputs,linear_regression/references/50,capacity_noise,% reading SD,0.5,,0.05
+inputs,linear_regression/references/50,capacity_quantization,mAh full step,0.25,1.0,5.0
+inputs,linear_regression/references/50,capacity_quantization,mAh full step,0.5,1.0,5.0
+inputs,linear_regression/references/50,cold_thermal_outage,mask cold settings,0.25,1.0,
+inputs,linear_regression/references/50,cold_thermal_outage,mask cold settings,0.5,1.0,
+inputs,linear_regression/references/50,latest_reference_missing,fraction masked,0.25,,0.1
+inputs,linear_regression/references/50,latest_reference_missing,fraction masked,0.5,,0.1
+inputs,linear_regression/references/50,optional_missing,fraction masked,0.25,1.0,
+inputs,linear_regression/references/50,optional_missing,fraction masked,0.5,1.0,
+inputs,linear_regression/references/50,origin_capacity_bias,% reading,0.25,,0.1
+inputs,linear_regression/references/50,origin_capacity_bias,% reading,0.5,0.1,0.25
+inputs,linear_regression/references/50,thermal_bias,°C,0.25,4.0,
+inputs,linear_regression/references/50,thermal_bias,°C,0.5,4.0,
+inputs,linear_regression/references/50,thermal_noise,°C SD,0.25,4.0,
+inputs,linear_regression/references/50,thermal_noise,°C SD,0.5,4.0,
+inputs,linear_regression/references/50,thermal_quantization,°C full step,0.25,4.0,
+inputs,linear_regression/references/50,thermal_quantization,°C full step,0.5,4.0,
+inputs,linear_regression/references/50,throughput_gain,% reading,0.25,40.0,
+inputs,linear_regression/references/50,throughput_gain,% reading,0.5,40.0,
+inputs,linear_regression/references/50,time_quantization,h full step,0.25,,1.0
+inputs,linear_regression/references/50,time_quantization,h full step,0.5,1.0,6.0
+inputs,persistence/last_reference/12,capacity_common_gain,% reading,0.25,4.0,
+inputs,persistence/last_reference/12,capacity_common_gain,% reading,0.5,4.0,
+inputs,persistence/last_reference/12,capacity_linear_drift,% per 28 d,0.25,0.5,1.0
+inputs,persistence/last_reference/12,capacity_linear_drift,% per 28 d,0.5,1.0,2.0
+inputs,persistence/last_reference/12,capacity_noise,% reading SD,0.25,0.05,0.1
+inputs,persistence/last_reference/12,capacity_noise,% reading SD,0.5,0.1,0.25
+inputs,persistence/last_reference/12,capacity_quantization,mAh full step,0.25,10.0,20.0
+inputs,persistence/last_reference/12,capacity_quantization,mAh full step,0.5,20.0,50.0
+inputs,persistence/last_reference/12,cold_thermal_outage,mask cold settings,0.25,1.0,
+inputs,persistence/last_reference/12,cold_thermal_outage,mask cold settings,0.5,1.0,
+inputs,persistence/last_reference/12,latest_reference_missing,fraction masked,0.25,,0.1
+inputs,persistence/last_reference/12,latest_reference_missing,fraction masked,0.5,,0.1
+inputs,persistence/last_reference/12,optional_missing,fraction masked,0.25,1.0,
+inputs,persistence/last_reference/12,optional_missing,fraction masked,0.5,1.0,
+inputs,persistence/last_reference/12,origin_capacity_bias,% reading,0.25,0.25,0.5
+inputs,persistence/last_reference/12,origin_capacity_bias,% reading,0.5,0.5,1.0
+inputs,persistence/last_reference/12,thermal_bias,°C,0.25,4.0,
+inputs,persistence/last_reference/12,thermal_bias,°C,0.5,4.0,
+inputs,persistence/last_reference/12,thermal_noise,°C SD,0.25,4.0,
+inputs,persistence/last_reference/12,thermal_noise,°C SD,0.5,4.0,
+inputs,persistence/last_reference/12,thermal_quantization,°C full step,0.25,4.0,
+inputs,persistence/last_reference/12,thermal_quantization,°C full step,0.5,4.0,
+inputs,persistence/last_reference/12,throughput_gain,% reading,0.25,40.0,
+inputs,persistence/last_reference/12,throughput_gain,% reading,0.5,40.0,
+inputs,persistence/last_reference/12,time_quantization,h full step,0.25,24.0,
+inputs,persistence/last_reference/12,time_quantization,h full step,0.5,24.0,
+inputs,persistence/last_reference/20,capacity_common_gain,% reading,0.25,4.0,
+inputs,persistence/last_reference/20,capacity_common_gain,% reading,0.5,4.0,
+inputs,persistence/last_reference/20,capacity_linear_drift,% per 28 d,0.25,0.5,1.0
+inputs,persistence/last_reference/20,capacity_linear_drift,% per 28 d,0.5,1.0,2.0
+inputs,persistence/last_reference/20,capacity_noise,% reading SD,0.25,0.05,0.1
+inputs,persistence/last_reference/20,capacity_noise,% reading SD,0.5,0.1,0.25
+inputs,persistence/last_reference/20,capacity_quantization,mAh full step,0.25,10.0,20.0
+inputs,persistence/last_reference/20,capacity_quantization,mAh full step,0.5,20.0,50.0
+inputs,persistence/last_reference/20,cold_thermal_outage,mask cold settings,0.25,1.0,
+inputs,persistence/last_reference/20,cold_thermal_outage,mask cold settings,0.5,1.0,
+inputs,persistence/last_reference/20,latest_reference_missing,fraction masked,0.25,,0.1
+inputs,persistence/last_reference/20,latest_reference_missing,fraction masked,0.5,,0.1
+inputs,persistence/last_reference/20,optional_missing,fraction masked,0.25,1.0,
+inputs,persistence/last_reference/20,optional_missing,fraction masked,0.5,1.0,
+inputs,persistence/last_reference/20,origin_capacity_bias,% reading,0.25,0.25,0.5
+inputs,persistence/last_reference/20,origin_capacity_bias,% reading,0.5,0.5,1.0
+inputs,persistence/last_reference/20,thermal_bias,°C,0.25,4.0,
+inputs,persistence/last_reference/20,thermal_bias,°C,0.5,4.0,
+inputs,persistence/last_reference/20,thermal_noise,°C SD,0.25,4.0,
+inputs,persistence/last_reference/20,thermal_noise,°C SD,0.5,4.0,
+inputs,persistence/last_reference/20,thermal_quantization,°C full step,0.25,4.0,
+inputs,persistence/last_reference/20,thermal_quantization,°C full step,0.5,4.0,
+inputs,persistence/last_reference/20,throughput_gain,% reading,0.25,40.0,
+inputs,persistence/last_reference/20,throughput_gain,% reading,0.5,40.0,
+inputs,persistence/last_reference/20,time_quantization,h full step,0.25,24.0,
+inputs,persistence/last_reference/20,time_quantization,h full step,0.5,24.0,
+inputs,persistence/last_reference/30,capacity_common_gain,% reading,0.25,4.0,
+inputs,persistence/last_reference/30,capacity_common_gain,% reading,0.5,4.0,
+inputs,persistence/last_reference/30,capacity_linear_drift,% per 28 d,0.25,0.5,1.0
+inputs,persistence/last_reference/30,capacity_linear_drift,% per 28 d,0.5,1.0,2.0
+inputs,persistence/last_reference/30,capacity_noise,% reading SD,0.25,0.05,0.1
+inputs,persistence/last_reference/30,capacity_noise,% reading SD,0.5,0.1,0.25
+inputs,persistence/last_reference/30,capacity_quantization,mAh full step,0.25,10.0,20.0
+inputs,persistence/last_reference/30,capacity_quantization,mAh full step,0.5,20.0,50.0
+inputs,persistence/last_reference/30,cold_thermal_outage,mask cold settings,0.25,1.0,
+inputs,persistence/last_reference/30,cold_thermal_outage,mask cold settings,0.5,1.0,
+inputs,persistence/last_reference/30,latest_reference_missing,fraction masked,0.25,,0.1
+inputs,persistence/last_reference/30,latest_reference_missing,fraction masked,0.5,,0.1
+inputs,persistence/last_reference/30,optional_missing,fraction masked,0.25,1.0,
+inputs,persistence/last_reference/30,optional_missing,fraction masked,0.5,1.0,
+inputs,persistence/last_reference/30,origin_capacity_bias,% reading,0.25,0.25,0.5
+inputs,persistence/last_reference/30,origin_capacity_bias,% reading,0.5,0.5,1.0
+inputs,persistence/last_reference/30,thermal_bias,°C,0.25,4.0,
+inputs,persistence/last_reference/30,thermal_bias,°C,0.5,4.0,
+inputs,persistence/last_reference/30,thermal_noise,°C SD,0.25,4.0,
+inputs,persistence/last_reference/30,thermal_noise,°C SD,0.5,4.0,
+inputs,persistence/last_reference/30,thermal_quantization,°C full step,0.25,4.0,
+inputs,persistence/last_reference/30,thermal_quantization,°C full step,0.5,4.0,
+inputs,persistence/last_reference/30,throughput_gain,% reading,0.25,40.0,
+inputs,persistence/last_reference/30,throughput_gain,% reading,0.5,40.0,
+inputs,persistence/last_reference/30,time_quantization,h full step,0.25,24.0,
+inputs,persistence/last_reference/30,time_quantization,h full step,0.5,24.0,
+inputs,persistence/last_reference/40,capacity_common_gain,% reading,0.25,4.0,
+inputs,persistence/last_reference/40,capacity_common_gain,% reading,0.5,4.0,
+inputs,persistence/last_reference/40,capacity_linear_drift,% per 28 d,0.25,0.5,1.0
+inputs,persistence/last_reference/40,capacity_linear_drift,% per 28 d,0.5,1.0,2.0
+inputs,persistence/last_reference/40,capacity_noise,% reading SD,0.25,0.05,0.1
+inputs,persistence/last_reference/40,capacity_noise,% reading SD,0.5,0.1,0.25
+inputs,persistence/last_reference/40,capacity_quantization,mAh full step,0.25,10.0,20.0
+inputs,persistence/last_reference/40,capacity_quantization,mAh full step,0.5,20.0,50.0
+inputs,persistence/last_reference/40,cold_thermal_outage,mask cold settings,0.25,1.0,
+inputs,persistence/last_reference/40,cold_thermal_outage,mask cold settings,0.5,1.0,
+inputs,persistence/last_reference/40,latest_reference_missing,fraction masked,0.25,,0.1
+inputs,persistence/last_reference/40,latest_reference_missing,fraction masked,0.5,,0.1
+inputs,persistence/last_reference/40,optional_missing,fraction masked,0.25,1.0,
+inputs,persistence/last_reference/40,optional_missing,fraction masked,0.5,1.0,
+inputs,persistence/last_reference/40,origin_capacity_bias,% reading,0.25,0.25,0.5
+inputs,persistence/last_reference/40,origin_capacity_bias,% reading,0.5,0.5,1.0
+inputs,persistence/last_reference/40,thermal_bias,°C,0.25,4.0,
+inputs,persistence/last_reference/40,thermal_bias,°C,0.5,4.0,
+inputs,persistence/last_reference/40,thermal_noise,°C SD,0.25,4.0,
+inputs,persistence/last_reference/40,thermal_noise,°C SD,0.5,4.0,
+inputs,persistence/last_reference/40,thermal_quantization,°C full step,0.25,4.0,
+inputs,persistence/last_reference/40,thermal_quantization,°C full step,0.5,4.0,
+inputs,persistence/last_reference/40,throughput_gain,% reading,0.25,40.0,
+inputs,persistence/last_reference/40,throughput_gain,% reading,0.5,40.0,
+inputs,persistence/last_reference/40,time_quantization,h full step,0.25,24.0,
+inputs,persistence/last_reference/40,time_quantization,h full step,0.5,24.0,
+inputs,persistence/last_reference/50,capacity_common_gain,% reading,0.25,4.0,
+inputs,persistence/last_reference/50,capacity_common_gain,% reading,0.5,4.0,
+inputs,persistence/last_reference/50,capacity_linear_drift,% per 28 d,0.25,0.5,1.0
+inputs,persistence/last_reference/50,capacity_linear_drift,% per 28 d,0.5,1.0,2.0
+inputs,persistence/last_reference/50,capacity_noise,% reading SD,0.25,0.05,0.1
+inputs,persistence/last_reference/50,capacity_noise,% reading SD,0.5,0.1,0.25
+inputs,persistence/last_reference/50,capacity_quantization,mAh full step,0.25,10.0,20.0
+inputs,persistence/last_reference/50,capacity_quantization,mAh full step,0.5,20.0,50.0
+inputs,persistence/last_reference/50,cold_thermal_outage,mask cold settings,0.25,1.0,
+inputs,persistence/last_reference/50,cold_thermal_outage,mask cold settings,0.5,1.0,
+inputs,persistence/last_reference/50,latest_reference_missing,fraction masked,0.25,,0.1
+inputs,persistence/last_reference/50,latest_reference_missing,fraction masked,0.5,,0.1
+inputs,persistence/last_reference/50,optional_missing,fraction masked,0.25,1.0,
+inputs,persistence/last_reference/50,optional_missing,fraction masked,0.5,1.0,
+inputs,persistence/last_reference/50,origin_capacity_bias,% reading,0.25,0.25,0.5
+inputs,persistence/last_reference/50,origin_capacity_bias,% reading,0.5,0.5,1.0
+inputs,persistence/last_reference/50,thermal_bias,°C,0.25,4.0,
+inputs,persistence/last_reference/50,thermal_bias,°C,0.5,4.0,
+inputs,persistence/last_reference/50,thermal_noise,°C SD,0.25,4.0,
+inputs,persistence/last_reference/50,thermal_noise,°C SD,0.5,4.0,
+inputs,persistence/last_reference/50,thermal_quantization,°C full step,0.25,4.0,
+inputs,persistence/last_reference/50,thermal_quantization,°C full step,0.5,4.0,
+inputs,persistence/last_reference/50,throughput_gain,% reading,0.25,40.0,
+inputs,persistence/last_reference/50,throughput_gain,% reading,0.5,40.0,
+inputs,persistence/last_reference/50,time_quantization,h full step,0.25,24.0,
+inputs,persistence/last_reference/50,time_quantization,h full step,0.5,24.0,
+labels,gaussian_process/full/12,followup_reference_bias,% reading,0.25,0.25,0.5
+labels,gaussian_process/full/12,followup_reference_bias,% reading,0.5,0.5,1.0
+labels,gaussian_process/full/12,followup_reference_drift,% per 28 d,0.25,,0.5
+labels,gaussian_process/full/12,followup_reference_drift,% per 28 d,0.5,0.5,1.0
+labels,gaussian_process/full/12,reference_common_gain,% reading,0.25,4.0,
+labels,gaussian_process/full/12,reference_common_gain,% reading,0.5,4.0,
+labels,gaussian_process/full/12,reference_independent_noise,% reading SD,0.25,0.1,0.25
+labels,gaussian_process/full/12,reference_independent_noise,% reading SD,0.5,0.1,0.25
+labels,gaussian_process/full/20,followup_reference_bias,% reading,0.25,0.25,0.5
+labels,gaussian_process/full/20,followup_reference_bias,% reading,0.5,0.5,1.0
+labels,gaussian_process/full/20,followup_reference_drift,% per 28 d,0.25,,0.5
+labels,gaussian_process/full/20,followup_reference_drift,% per 28 d,0.5,0.5,1.0
+labels,gaussian_process/full/20,reference_common_gain,% reading,0.25,4.0,
+labels,gaussian_process/full/20,reference_common_gain,% reading,0.5,4.0,
+labels,gaussian_process/full/20,reference_independent_noise,% reading SD,0.25,0.1,0.25
+labels,gaussian_process/full/20,reference_independent_noise,% reading SD,0.5,0.1,0.25
+labels,gaussian_process/full/30,followup_reference_bias,% reading,0.25,0.25,0.5
+labels,gaussian_process/full/30,followup_reference_bias,% reading,0.5,0.5,1.0
+labels,gaussian_process/full/30,followup_reference_drift,% per 28 d,0.25,,0.5
+labels,gaussian_process/full/30,followup_reference_drift,% per 28 d,0.5,0.5,1.0
+labels,gaussian_process/full/30,reference_common_gain,% reading,0.25,4.0,
+labels,gaussian_process/full/30,reference_common_gain,% reading,0.5,4.0,
+labels,gaussian_process/full/30,reference_independent_noise,% reading SD,0.25,0.1,0.25
+labels,gaussian_process/full/30,reference_independent_noise,% reading SD,0.5,0.1,0.25
+labels,gaussian_process/full/40,followup_reference_bias,% reading,0.25,0.25,0.5
+labels,gaussian_process/full/40,followup_reference_bias,% reading,0.5,0.5,1.0
+labels,gaussian_process/full/40,followup_reference_drift,% per 28 d,0.25,,0.5
+labels,gaussian_process/full/40,followup_reference_drift,% per 28 d,0.5,0.5,1.0
+labels,gaussian_process/full/40,reference_common_gain,% reading,0.25,4.0,
+labels,gaussian_process/full/40,reference_common_gain,% reading,0.5,4.0,
+labels,gaussian_process/full/40,reference_independent_noise,% reading SD,0.25,0.1,0.25
+labels,gaussian_process/full/40,reference_independent_noise,% reading SD,0.5,0.1,0.25
+labels,gaussian_process/full/50,followup_reference_bias,% reading,0.25,0.25,0.5
+labels,gaussian_process/full/50,followup_reference_bias,% reading,0.5,0.5,1.0
+labels,gaussian_process/full/50,followup_reference_drift,% per 28 d,0.25,,0.5
+labels,gaussian_process/full/50,followup_reference_drift,% per 28 d,0.5,0.5,1.0
+labels,gaussian_process/full/50,reference_common_gain,% reading,0.25,4.0,
+labels,gaussian_process/full/50,reference_common_gain,% reading,0.5,4.0,
+labels,gaussian_process/full/50,reference_independent_noise,% reading SD,0.25,0.1,0.25
+labels,gaussian_process/full/50,reference_independent_noise,% reading SD,0.5,0.1,0.25
+labels,linear_regression/references/12,followup_reference_bias,% reading,0.25,0.25,0.5
+labels,linear_regression/references/12,followup_reference_bias,% reading,0.5,0.5,1.0
+labels,linear_regression/references/12,followup_reference_drift,% per 28 d,0.25,,0.5
+labels,linear_regression/references/12,followup_reference_drift,% per 28 d,0.5,0.5,1.0
+labels,linear_regression/references/12,reference_common_gain,% reading,0.25,4.0,
+labels,linear_regression/references/12,reference_common_gain,% reading,0.5,4.0,
+labels,linear_regression/references/12,reference_independent_noise,% reading SD,0.25,0.1,0.25
+labels,linear_regression/references/12,reference_independent_noise,% reading SD,0.5,0.1,0.25
+labels,linear_regression/references/20,followup_reference_bias,% reading,0.25,0.25,0.5
+labels,linear_regression/references/20,followup_reference_bias,% reading,0.5,0.5,1.0
+labels,linear_regression/references/20,followup_reference_drift,% per 28 d,0.25,,0.5
+labels,linear_regression/references/20,followup_reference_drift,% per 28 d,0.5,0.5,1.0
+labels,linear_regression/references/20,reference_common_gain,% reading,0.25,4.0,
+labels,linear_regression/references/20,reference_common_gain,% reading,0.5,4.0,
+labels,linear_regression/references/20,reference_independent_noise,% reading SD,0.25,0.1,0.25
+labels,linear_regression/references/20,reference_independent_noise,% reading SD,0.5,0.1,0.25
+labels,linear_regression/references/30,followup_reference_bias,% reading,0.25,0.25,0.5
+labels,linear_regression/references/30,followup_reference_bias,% reading,0.5,0.5,1.0
+labels,linear_regression/references/30,followup_reference_drift,% per 28 d,0.25,,0.5
+labels,linear_regression/references/30,followup_reference_drift,% per 28 d,0.5,0.5,1.0
+labels,linear_regression/references/30,reference_common_gain,% reading,0.25,4.0,
+labels,linear_regression/references/30,reference_common_gain,% reading,0.5,4.0,
+labels,linear_regression/references/30,reference_independent_noise,% reading SD,0.25,0.1,0.25
+labels,linear_regression/references/30,reference_independent_noise,% reading SD,0.5,0.1,0.25
+labels,linear_regression/references/40,followup_reference_bias,% reading,0.25,0.25,0.5
+labels,linear_regression/references/40,followup_reference_bias,% reading,0.5,0.5,1.0
+labels,linear_regression/references/40,followup_reference_drift,% per 28 d,0.25,,0.5
+labels,linear_regression/references/40,followup_reference_drift,% per 28 d,0.5,0.5,1.0
+labels,linear_regression/references/40,reference_common_gain,% reading,0.25,4.0,
+labels,linear_regression/references/40,reference_common_gain,% reading,0.5,4.0,
+labels,linear_regression/references/40,reference_independent_noise,% reading SD,0.25,0.1,0.25
+labels,linear_regression/references/40,reference_independent_noise,% reading SD,0.5,0.1,0.25
+labels,linear_regression/references/50,followup_reference_bias,% reading,0.25,0.25,0.5
+labels,linear_regression/references/50,followup_reference_bias,% reading,0.5,0.5,1.0
+labels,linear_regression/references/50,followup_reference_drift,% per 28 d,0.25,,0.5
+labels,linear_regression/references/50,followup_reference_drift,% per 28 d,0.5,0.5,1.0
+labels,linear_regression/references/50,reference_common_gain,% reading,0.25,4.0,
+labels,linear_regression/references/50,reference_common_gain,% reading,0.5,4.0,
+labels,linear_regression/references/50,reference_independent_noise,% reading SD,0.25,0.1,0.25
+labels,linear_regression/references/50,reference_independent_noise,% reading SD,0.5,0.1,0.25
+labels,persistence/last_reference/12,followup_reference_bias,% reading,0.25,0.25,0.5
+labels,persistence/last_reference/12,followup_reference_bias,% reading,0.5,0.5,1.0
+labels,persistence/last_reference/12,followup_reference_drift,% per 28 d,0.25,,0.5
+labels,persistence/last_reference/12,followup_reference_drift,% per 28 d,0.5,0.5,1.0
+labels,persistence/last_reference/12,reference_common_gain,% reading,0.25,4.0,
+labels,persistence/last_reference/12,reference_common_gain,% reading,0.5,4.0,
+labels,persistence/last_reference/12,reference_independent_noise,% reading SD,0.25,0.1,0.25
+labels,persistence/last_reference/12,reference_independent_noise,% reading SD,0.5,0.1,0.25
+labels,persistence/last_reference/20,followup_reference_bias,% reading,0.25,0.25,0.5
+labels,persistence/last_reference/20,followup_reference_bias,% reading,0.5,0.5,1.0
+labels,persistence/last_reference/20,followup_reference_drift,% per 28 d,0.25,,0.5
+labels,persistence/last_reference/20,followup_reference_drift,% per 28 d,0.5,0.5,1.0
+labels,persistence/last_reference/20,reference_common_gain,% reading,0.25,4.0,
+labels,persistence/last_reference/20,reference_common_gain,% reading,0.5,4.0,
+labels,persistence/last_reference/20,reference_independent_noise,% reading SD,0.25,0.1,0.25
+labels,persistence/last_reference/20,reference_independent_noise,% reading SD,0.5,0.1,0.25
+labels,persistence/last_reference/30,followup_reference_bias,% reading,0.25,0.25,0.5
+labels,persistence/last_reference/30,followup_reference_bias,% reading,0.5,0.5,1.0
+labels,persistence/last_reference/30,followup_reference_drift,% per 28 d,0.25,,0.5
+labels,persistence/last_reference/30,followup_reference_drift,% per 28 d,0.5,0.5,1.0
+labels,persistence/last_reference/30,reference_common_gain,% reading,0.25,4.0,
+labels,persistence/last_reference/30,reference_common_gain,% reading,0.5,4.0,
+labels,persistence/last_reference/30,reference_independent_noise,% reading SD,0.25,0.1,0.25
+labels,persistence/last_reference/30,reference_independent_noise,% reading SD,0.5,0.1,0.25
+labels,persistence/last_reference/40,followup_reference_bias,% reading,0.25,0.25,0.5
+labels,persistence/last_reference/40,followup_reference_bias,% reading,0.5,0.5,1.0
+labels,persistence/last_reference/40,followup_reference_drift,% per 28 d,0.25,,0.5
+labels,persistence/last_reference/40,followup_reference_drift,% per 28 d,0.5,0.5,1.0
+labels,persistence/last_reference/40,reference_common_gain,% reading,0.25,4.0,
+labels,persistence/last_reference/40,reference_common_gain,% reading,0.5,4.0,
+labels,persistence/last_reference/40,reference_independent_noise,% reading SD,0.25,0.1,0.25
+labels,persistence/last_reference/40,reference_independent_noise,% reading SD,0.5,0.1,0.25
+labels,persistence/last_reference/50,followup_reference_bias,% reading,0.25,0.25,0.5
+labels,persistence/last_reference/50,followup_reference_bias,% reading,0.5,0.5,1.0
+labels,persistence/last_reference/50,followup_reference_drift,% per 28 d,0.25,,0.5
+labels,persistence/last_reference/50,followup_reference_drift,% per 28 d,0.5,0.5,1.0
+labels,persistence/last_reference/50,reference_common_gain,% reading,0.25,4.0,
+labels,persistence/last_reference/50,reference_common_gain,% reading,0.5,4.0,
+labels,persistence/last_reference/50,reference_independent_noise,% reading SD,0.25,0.1,0.25
+labels,persistence/last_reference/50,reference_independent_noise,% reading SD,0.5,0.1,0.25

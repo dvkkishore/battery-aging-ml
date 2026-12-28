@@ -1,0 +1,76 @@
+Submission package verification, 2026-12-19
+Offline Debian guest with Python 3.11 and pinned Linux wheels. The VM used the existing local KIT processed archive for two source-level checks.
+The test run loaded the eight existing suites in one Python process and checked the frozen published results. Both shipped shell entry points passed POSIX syntax checks.
+
+Linux 6.1.0-59-cloud-amd64 x86_64
+12.15
+Python 3.11.2
+Submission sources and existing KIT input staged.
+Validated 175 published payloads and 57 source/configuration files
+Checking Early_Aging_Forecasting
+Checking Condition_Selection
+Checking Limited_Data_Evaluation
+Checking Knowledge_Reuse
+Checking Test_Shortening/Joint_Forecasting_and_Shortening
+Checking External_Validation
+Checking Knowledge_Reuse/Advanced_Comparisons
+Checking Campaign_Feasibility
+test_dropping_all_future_rows_preserves_inputs (test_forecasting.PocTests.test_dropping_all_future_rows_preserves_inputs) ... ok
+test_paired_predictions_and_baseline_formula (test_forecasting.PocTests.test_paired_predictions_and_baseline_formula) ... ok
+test_pinned_cohort_and_target (test_forecasting.PocTests.test_pinned_cohort_and_target) ... ok
+test_reported_metrics_match_predictions (test_forecasting.PocTests.test_reported_metrics_match_predictions) ... [  100.656206] hrtimer: interrupt took 10904300 ns
+ok
+test_split_reproducibility_and_disjoint_roles (test_forecasting.PocTests.test_split_reproducibility_and_disjoint_roles) ... ok
+test_f3_delayed_prediction_inputs_and_pending_limit (test_design_replays.ReplayTests.test_f3_delayed_prediction_inputs_and_pending_limit) ... ok
+test_f3_identical_reserves_anchors_and_cost (test_design_replays.ReplayTests.test_f3_identical_reserves_anchors_and_cost) ... ok
+test_f3_information_and_scores (test_design_replays.ReplayTests.test_f3_information_and_scores) ... ok
+test_f4_fixed_panel_and_historical_donors (test_design_replays.ReplayTests.test_f4_fixed_panel_and_historical_donors) ... ok
+test_f4_reserved_scores_and_matched_budgets (test_design_replays.ReplayTests.test_f4_reserved_scores_and_matched_budgets) ... ok
+test_pools_and_missing_outcomes (test_design_replays.ReplayTests.test_pools_and_missing_outcomes) ... ok
+test_klick_provenance_and_protocol_holdouts (test_validation.C05Tests.test_klick_provenance_and_protocol_holdouts) ... ok
+test_learning_budget_reservations_and_nested_groups (test_validation.C05Tests.test_learning_budget_reservations_and_nested_groups) ... ok
+test_learning_common_outcomes_and_calibration_floor (test_validation.C05Tests.test_learning_common_outcomes_and_calibration_floor) ... ok
+test_perturbations_keep_labels_isolated_and_respect_cancellation (test_validation.C05Tests.test_perturbations_keep_labels_isolated_and_respect_cancellation) ... ok
+test_pinned_inputs_read_in_place (test_validation.C05Tests.test_pinned_inputs_read_in_place) ... ok
+test_risk_denominators_and_counterfactual (test_validation.C05Tests.test_risk_denominators_and_counterfactual) ... ok
+test_shadow_rules_do_not_use_outcome_labels (test_validation.C05Tests.test_shadow_rules_do_not_use_outcome_labels) ... ok
+test_cross_chemistry_gate_and_matched_timing (test_knowledge_reuse.C05E.test_cross_chemistry_gate_and_matched_timing) ... ok
+test_nonlinear_receipts_reuse_the_original_roles (test_knowledge_reuse.C05E.test_nonlinear_receipts_reuse_the_original_roles) ... ok
+test_pinned_kit_eoc (test_knowledge_reuse.C05E.test_pinned_kit_eoc) ... ok
+test_plots_are_generated (test_knowledge_reuse.C05E.test_plots_are_generated) ... ok
+test_receipt_fingerprints (test_knowledge_reuse.C05E.test_receipt_fingerprints) ... ok
+test_reported_transfer_deltas_are_paired (test_knowledge_reuse.C05E.test_reported_transfer_deltas_are_paired) ... ok
+test_thermal_models_share_evaluation_and_calibration (test_knowledge_reuse.C05E.test_thermal_models_share_evaluation_and_calibration) ... ok
+test_thermal_roles_are_nested_and_condition_disjoint (test_knowledge_reuse.C05E.test_thermal_roles_are_nested_and_condition_disjoint) ... ok
+test_action_and_risk_equivalent_to_all_original_c05d_rules (test_joint.JointTest.test_action_and_risk_equivalent_to_all_original_c05d_rules) ... ok
+test_all_original_stress_levels_and_feature_arms (test_joint.JointTest.test_all_original_stress_levels_and_feature_arms) ... ok
+test_exact_c05a_forecasts_roles_and_source_hashes (test_joint.JointTest.test_exact_c05a_forecasts_roles_and_source_hashes) ... ok
+test_finite_rank_and_unbounded_bands_continue (test_joint.JointTest.test_finite_rank_and_unbounded_bands_continue) ... ok
+test_outage_same_forecast_and_required_input_abstention (test_joint.JointTest.test_outage_same_forecast_and_required_input_abstention) ... ok
+test_plot_output (test_joint.JointTest.test_plot_output) ... ok
+test_policy_conservation_and_guards (test_joint.JointTest.test_policy_conservation_and_guards) ... ok
+test_reference_errors_preserve_actions (test_joint.JointTest.test_reference_errors_preserve_actions) ... ok
+test_all_roles_independent_and_caps_matched (test_external_validation.C06C.test_all_roles_independent_and_caps_matched) ... ok
+test_f3_identical_reserves_f4_independent_cells (test_external_validation.C06C.test_f3_identical_reserves_f4_independent_cells) ... ok
+test_kit_matches_previous_manifest (test_external_validation.C06C.test_kit_matches_previous_manifest) ... ok
+test_matched_forecasts_and_no_unsafe_clearance (test_external_validation.C06C.test_matched_forecasts_and_no_unsafe_clearance) ... ok
+test_native_reference_and_input_lineage (test_external_validation.C06C.test_native_reference_and_input_lineage) ... ok
+test_receipts_and_native_counts (test_external_validation.C06C.test_receipts_and_native_counts) ... ok
+test_selection_reproduced_with_proper_fit_only (test_external_validation.C06C.test_selection_reproduced_with_proper_fit_only) ... ok
+test_calibration_rank_and_calendar_at_issue (test_waveform_and_adaptation.C06DTest.test_calibration_rank_and_calendar_at_issue) ... ok
+test_issue_only_shape_lineage (test_waveform_and_adaptation.C06DTest.test_issue_only_shape_lineage) ... ok
+test_pretraining_excludes_held_cells_and_conditions (test_waveform_and_adaptation.C06DTest.test_pretraining_excludes_held_cells_and_conditions) ... ok
+test_reuses_values_and_routes_optional_loss (test_waveform_and_adaptation.C06DTest.test_reuses_values_and_routes_optional_loss) ... ok
+test_true_leave_temperature_out_and_matched_budgets (test_waveform_and_adaptation.C06DTest.test_true_leave_temperature_out_and_matched_budgets) ... ok
+test_allocation_prior_matures_and_falls_back (test_campaigns.C07.test_allocation_prior_matures_and_falls_back) ... ok
+test_condition_selection_keeps_reserve_and_warmup_fixed (test_campaigns.C07.test_condition_selection_keeps_reserve_and_warmup_fixed) ... ok
+test_exact_costs_and_specimen_roles (test_campaigns.C07.test_exact_costs_and_specimen_roles) ... ok
+test_forecast_decisions_use_mature_disjoint_labels (test_campaigns.C07.test_forecast_decisions_use_mature_disjoint_labels) ... ok
+test_no_clearance_on_unbounded_intervals (test_campaigns.C07.test_no_clearance_on_unbounded_intervals) ... ok
+test_selection_reuses_inner_proper_fit_cost_only (test_campaigns.C07.test_selection_reuses_inner_proper_fit_cost_only) ... ok
+
+----------------------------------------------------------------------
+Ran 52 tests in 253.864s
+
+OK
+SUBMISSION_CHECK_EXIT=0

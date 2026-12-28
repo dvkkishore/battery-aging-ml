@@ -1,0 +1,35 @@
+{
+  "source": "https://github.com/Ruifeng-Tan/PBT/blob/main/data_provider/data_split_recorder.py#L748",
+  "training_recipe": "https://github.com/Ruifeng-Tan/PBT/blob/main/scripts/PBT.sh#L464",
+  "scope": "Public reference code roster, not binary checkpoint provenance",
+  "counts": {
+    "eligible": [
+      {
+        "dataset": "isu_weekly",
+        "specimens": 72,
+        "public_train": 36,
+        "public_validation": 14
+      },
+      {
+        "dataset": "isu_short",
+        "specimens": 179,
+        "public_train": 108,
+        "public_validation": 34
+      }
+    ],
+    "assessment": [
+      {
+        "dataset": "isu_short",
+        "specimens": 179,
+        "public_train": 108,
+        "public_validation": 34
+      },
+      {
+        "dataset": "isu_weekly",
+        "specimens": 72,
+        "public_train": 36,
+        "public_validation": 14
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+configuration,matched_strata,comparable_counts,complete_same_stratum_donors,donor_condition_ids,comparison,limitation
+"chamber day 60, 2C/2C, DoD 80 vs 20, 25degC",2,3/3,1,DOD100_2C2C_25degC,balanced-only feasible,variance prior lacks three donor conditions
+"chamber day 60, 2C/2C, DoD 80 vs 20, 40degC",2,3/3,2,DOD100_1C1C_40degC DOD100_2C2C_40degC,balanced-only feasible,variance prior lacks three donor conditions
+"calendar day 289, 40 vs 25 degC, checkup schedule 0-1-2-3-4-5-6",2,3/3,0,,balanced-only feasible,"three per schedule and temperature, no donor conditions"
+"calendar day 289, 40 vs 25 degC, checkup schedule 0-4-6",2,3/3,0,,balanced-only feasible,"three per schedule and temperature, no donor conditions"
+"room temperature, screen at days 30, 60 and 90",0,see klick_pool_counts.csv,0,,unsupported,mixed embedded protocols at 1C/1C and sparse matched horizons for other protocols

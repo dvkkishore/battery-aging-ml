@@ -1,0 +1,13 @@
+contrast,low_condition,high_condition,nominal_temp_c,aging_v_min,aging_v_max,discharge_rate_c,eligible,reason
+P018_to_P020,P018,P020,0.0,2.5,4.2,1.0,True,complete
+P026_to_P028,P026,P028,0.0,3.249,4.092,1.0,True,complete
+P022_to_P024,P022,P024,0.0,3.249,4.2,1.0,False,an arm lacks three comparable outcomes
+P030_to_P032,P030,P032,10.0,2.5,4.2,1.0,True,complete
+P038_to_P040,P038,P040,10.0,3.249,4.092,1.0,True,complete
+P034_to_P036,P034,P036,10.0,3.249,4.2,1.0,True,complete
+P042_to_P044,P042,P044,25.0,2.5,4.2,1.0,False,an arm lacks three comparable outcomes
+P050_to_P052,P050,P052,25.0,3.249,4.092,1.0,True,complete
+P046_to_P048,P046,P048,25.0,3.249,4.2,1.0,True,complete
+P054_to_P056,P054,P056,40.0,2.5,4.2,1.0,True,complete
+P062_to_P064,P062,P064,40.0,3.249,4.092,1.0,True,complete
+P058_to_P060,P058,P060,40.0,3.249,4.2,1.0,True,complete

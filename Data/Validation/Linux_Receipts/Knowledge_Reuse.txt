@@ -1,0 +1,43 @@
+C05E end-to-end Linux verification
+Local Debian 12 x86-64 QEMU guest with offline wheels and approved input receipts.
+All result tables and plots in this folder are from the Linux execution.
+
+Linux 6.1.0-59-cloud-amd64 x86_64 GNU/Linux
+12.15
+Python 3.11.2
+Command: sh 'C05E Knowledge Reuse/run.sh'
+C05E cross-chemistry availability and support gate complete
+C05E matched within-KIT source reuse complete
+C05E nonlinear comparison on original C05A roles complete
+test_cross_chemistry_gate_and_matched_timing (test_knowledge_reuse.C05E.test_cross_chemistry_gate_and_matched_timing) ... ok
+test_nonlinear_receipts_reuse_the_original_roles (test_knowledge_reuse.C05E.test_nonlinear_receipts_reuse_the_original_roles) ... ok
+test_plots_are_generated (test_knowledge_reuse.C05E.test_plots_are_generated) ... ok
+test_receipt_fingerprints (test_knowledge_reuse.C05E.test_receipt_fingerprints) ... ok
+test_reported_transfer_deltas_are_paired (test_knowledge_reuse.C05E.test_reported_transfer_deltas_are_paired) ... ok
+test_thermal_models_share_evaluation_and_calibration (test_knowledge_reuse.C05E.test_thermal_models_share_evaluation_and_calibration) ... ok
+test_thermal_roles_are_nested_and_condition_disjoint (test_knowledge_reuse.C05E.test_thermal_roles_are_nested_and_condition_disjoint) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 14.232s
+
+OK
+workflow_exit=0
+
+The Windows preflight and Linux run agreed on input SHA-256 values, labels and manifests.
+Apart from runtimes and optimizer-dependent MLP forecasts and metrics, numeric fields matched
+to 1e-8 relative and absolute tolerance. The MLP kept identical roles, targets, coverage and rank.
+Its mean MAE moved from 3.494 to 3.489 pp. The largest forecast delta was 1.297 pp, and the largest
+draw-level MLP MAE difference was 0.0471 pp. The nonlinear table maximum also includes interval bounds.
+The table gives maximum absolute differences over remaining finite numeric values.
+cross_chemistry_eligibility.csv     324 rows  max delta 0
+cross_chemistry_gates.csv       3 rows  max delta 0
+cross_chemistry_support.csv      12 rows  max delta 0
+nonlinear_costs.csv     440 rows  max delta 0
+nonlinear_learning.csv     208 rows  max delta 0.20238429788
+nonlinear_predictions.csv   20064 rows  max delta 1.43507611143
+reuse_costs.csv    1536 rows  max delta 0
+reuse_deltas.csv      64 rows  max delta 4.4408920985e-15
+reuse_learning.csv     384 rows  max delta 2.13162820728e-14
+reuse_manifest.csv    7680 rows  max delta 0
+reuse_predictions.csv   27648 rows  max delta 9.94759830064e-14
+reuse_source_models.csv       2 rows  max delta 8.881784197e-16

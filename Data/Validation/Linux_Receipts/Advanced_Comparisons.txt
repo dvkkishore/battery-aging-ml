@@ -1,0 +1,44 @@
+Linux 6.1.0-59-cloud-amd64 x86_64
+12.15
+Python 3.11.2
+Command: sh 'C06D Advanced Validation/run.sh' --from-raw
+Approved dataset files, receipts, and pinned dependencies staged
+                           sum  count
+dataset          visit               
+bahrke_calendar  baseline   23     23
+                 origin     23     23
+isu_short        baseline  178    179
+                 origin    179    179
+isu_weekly       baseline   72     72
+                 origin     72     72
+stroebl_calendar baseline   53     53
+                 origin     53     53
+C06D produced 230,859 predictions
+C06D completed in 49.1 s
+test_calibration_rank_and_calendar_at_issue (test_c06d.C06DTest.test_calibration_rank_and_calendar_at_issue) ... ok
+test_issue_only_shape_lineage (test_c06d.C06DTest.test_issue_only_shape_lineage) ... ok
+test_pretraining_excludes_held_cells_and_conditions (test_c06d.C06DTest.test_pretraining_excludes_held_cells_and_conditions) ... ok
+test_reuses_values_and_routes_optional_loss (test_c06d.C06DTest.test_reuses_values_and_routes_optional_loss) ... ok
+test_true_leave_temperature_out_and_matched_budgets (test_c06d.C06DTest.test_true_leave_temperature_out_and_matched_budgets) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.448s
+
+OK
+Exit status: 0
+
+Offline Debian results match the Windows run within numerical tolerance. Runtime measurements excluded.
+Three Debian-generated plots are retained in results.
+prepared/shapes.csv (654 rows)
+prepared/cycle_gate.csv (3 rows)
+prepared/lineage.json
+results/summary.csv (631 rows)
+results/resample_metrics.csv (10091 rows)
+results/paired_deltas.csv (5451 rows)
+results/predictions.csv.gz (230859 rows)
+results/pretraining_manifest.csv (15280 rows)
+results/fewshot_manifest.csv (5360 rows)
+results/fewshot_support.csv (144 rows)
+results/representation_support.csv (208 rows)
+results/timings.csv (1710 rows)
+prepared/cycle_input_scout.npz (3, 100, 2, 50, 3)
