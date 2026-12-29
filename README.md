@@ -48,7 +48,3 @@ sh Implementation/run_workflow.sh external-validation
 ```
 
 This refits the predefined and locally selected models under the recorded study-specific protocols, writes results to `.replay/external-validation/results/` and runs the corresponding regression suite. Compare `comparison.csv`, `paired_deltas.csv` and the split manifest in that directory with the [archived external-validation outputs](Results/Tables/External_Validation/). Other workflows and optional preparation from original publisher files are covered in the [reproduction guide](Documentation/Reproducibility.md).
-
-## My contribution and AI assistance
-
-I formulated the problem, chose the methods and datasets, defined the experiments, reviewed the implementation, interpreted the results and refined the engineering recommendations. I used ChatGPT for research and technical discussion, and OpenAI Codex for Python implementation, experimental execution, debugging, verification and repository preparation. AI also assisted with the academic report and its formatting.
